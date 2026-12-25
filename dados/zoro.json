@@ -1,16 +1,16 @@
 {
  "meta": {
-  "atualizado": "23/12/2026",
+  "atualizado": "24/12/2026",
   "data_ref_research": "Maio/2026",
-  "data_ref_mercado": "Cotacoes, valor de mercado, P/VP e DY 12m: Yahoo Finance, 23/12/2026. Ranking Clube FII e consenso das casas: Maio/2026."
+  "data_ref_mercado": "Cotacoes, valor de mercado, P/VP e DY 12m: Yahoo Finance, 24/12/2026. Ranking Clube FII e consenso das casas: Maio/2026."
  },
  "ifix": {
   "fech": 3626.87,
-  "data": "23/12/2026",
+  "data": "24/12/2026",
   "var_dia_pct": 1.85,
   "var_mes_pct": -1.01,
   "max_52s": 3990.57,
-  "obs": "IFIX em 3626,87 pontos no fechamento de 23/12/2026 (fonte: Yahoo (IFIX.SA))",
+  "obs": "IFIX em 3626,87 pontos no fechamento de 24/12/2026 (fonte: Yahoo (IFIX.SA))",
   "min_52s": 3425.42
  },
  "ifixEvo": [
@@ -5437,12 +5437,12 @@
  ],
  "precoFonte": {
   "fonte": "Yahoo Finance",
-  "data": "23/12/2026"
+  "data": "24/12/2026"
  },
  "mercado": {
   "fonte": "Yahoo Finance",
   "completo": false,
-  "atualizado_em": "23/12/2026 22:51 (BRT)",
+  "atualizado_em": "24/12/2026 22:45 (BRT)",
   "sem_cotacao": [
    "ARCT11",
    "BBPO11",
@@ -5647,10 +5647,10 @@
    },
    "BTRA11": {
     "preco": 61.05,
-    "prov12m": 10.2,
+    "prov12m": 11.2,
     "cotas": null,
     "vpa": null,
-    "dy12m": 16.71
+    "dy12m": 18.35
    },
    "CACR11": {
     "preco": 8.25,
@@ -5804,12 +5804,12 @@
    },
    "GZIT11": {
     "preco": 30.28,
-    "prov12m": 4.74,
+    "prov12m": 5.16,
     "cotas": 23297836.0,
     "vpa": 86.89,
     "vm": 705458474.08,
     "pvp": 0.3485,
-    "dy12m": 15.65
+    "dy12m": 17.04
    },
    "HABT11": {
     "preco": 61.87,
@@ -7041,6 +7041,10 @@
   },
   {
    "d": "23/12/2026",
+   "v": 3626.87
+  },
+  {
+   "d": "24/12/2026",
    "v": 3626.87
   }
  ]
