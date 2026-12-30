@@ -5,12 +5,12 @@
   "data_ref_mercado": "Cotacoes, valor de mercado, P/VP e DY 12m: Yahoo Finance, 29/12/2026. Ranking Clube FII e consenso das casas: Maio/2026."
  },
  "ifix": {
-  "fech": 3607.95,
+  "fech": 3639.01,
   "data": "29/12/2026",
-  "var_dia_pct": -0.52,
-  "var_mes_pct": -1.53,
+  "var_dia_pct": 0.86,
+  "var_mes_pct": -0.68,
   "max_52s": 3990.57,
-  "obs": "IFIX em 3607,95 pontos no fechamento de 29/12/2026 (fonte: Yahoo (IFIX.SA))",
+  "obs": "IFIX em 3639,01 pontos no fechamento de 29/12/2026 (fonte: Yahoo (IFIX.SA))",
   "min_52s": 3425.42
  },
  "ifixEvo": [
@@ -82,88 +82,88 @@
    "n": "Kinea Rendimentos Imobiliários",
    "p": 7.097,
    "s": "Recebíveis (Papel)",
-   "preco": 103.77,
-   "vm": 11112690074.94
+   "preco": 104.31,
+   "vm": 11170518470.82
   },
   {
    "t": "KNIP11",
    "n": "Kinea Índice de Preços",
    "p": 4.886,
    "s": "Recebíveis (Papel)",
-   "preco": 88.48,
-   "vm": 7085317897.28
+   "preco": 89.66,
+   "vm": 7179810156.76
   },
   {
    "t": "XPML11",
    "n": "XP Malls",
    "p": 4.549,
    "s": "Shoppings",
-   "preco": 90.2,
-   "vm": 5800586561.0
+   "preco": 92.35,
+   "vm": 5938848879.25
   },
   {
    "t": "HGLG11",
    "n": "CGHG Logística",
    "p": 4.418,
    "s": "Logística",
-   "preco": 147.8,
-   "vm": 6739937911.0
+   "preco": 149.72,
+   "vm": 6827493261.4
   },
   {
    "t": "BTLG11",
    "n": "Btg Pactual Logistica Fdo Inv Imob – Fii",
    "p": 3.69,
    "s": "Logística",
-   "preco": 97.64,
-   "vm": 6775205230.72
+   "preco": 98.6,
+   "vm": 6841819292.8
   },
   {
    "t": "KNRI11",
    "n": "Kinea Renda Imobiliária",
    "p": 3.154,
    "s": "Híbrido/Outros",
-   "preco": 154.86,
-   "vm": 4367678718.42
+   "preco": 158.5,
+   "vm": 4470341449.5
   },
   {
    "t": "MXRF11",
    "n": "Maxi Renda",
    "p": 2.978,
    "s": "Recebíveis (Papel)",
-   "preco": 8.83,
-   "vm": 5008431390.59
+   "preco": 8.92,
+   "vm": 5059479955.16
   },
   {
    "t": "VISC11",
    "n": "Vinci Shopping Centers",
    "p": 2.087,
    "s": "Shoppings",
-   "preco": 104.05,
-   "vm": 2999619992.0
+   "preco": 104.48,
+   "vm": 3012016307.2
   },
   {
    "t": "XPLG11",
    "n": "XP Log",
    "p": 2.076,
    "s": "Logística",
-   "preco": 84.77,
-   "vm": 4356338522.69
+   "preco": 85.95,
+   "vm": 4416978837.15
   },
   {
    "t": "KNHY11",
    "n": "Kinea High Yield CRI",
    "p": 2.07,
    "s": "Recebíveis (Papel)",
-   "preco": 93.75,
-   "vm": 2922476531.25
+   "preco": 94.32,
+   "vm": 2940245188.56
   },
   {
    "t": "TRXF11",
    "n": "TRX Real Estate",
    "p": 1.986,
    "s": "Híbrido/Outros",
-   "preco": 47.5,
-   "vm": 2965458345.0
+   "preco": 47.18,
+   "vm": 2945480520.36
   },
   {
    "t": "HGRU11",
@@ -178,16 +178,16 @@
    "n": "CSHG Brasil Shopping",
    "p": 1.778,
    "s": "Shoppings",
-   "preco": 17.67,
-   "vm": 2550765678.42
+   "preco": 18.0,
+   "vm": 2598403068.0
   },
   {
    "t": "CPTS11",
    "n": "Capitania Securities II",
    "p": 1.756,
    "s": "Recebíveis (Papel)",
-   "preco": 6.7,
-   "vm": 2435471084.9
+   "preco": 6.69,
+   "vm": 2431836053.43
   },
   {
    "t": "IRDM11",
@@ -202,24 +202,24 @@
    "n": "Kinea Unique Hy Cdi Fundo De Investimento Imob",
    "p": 1.493,
    "s": "Recebíveis (Papel)",
-   "preco": 97.4,
-   "vm": 2092612702.0
+   "preco": 97.37,
+   "vm": 2091968160.1
   },
   {
    "t": "GGRC11",
    "n": "GGR Covepi Renda",
    "p": 1.448,
    "s": "Logística",
-   "preco": 8.29,
-   "vm": 2865931398.53
+   "preco": 8.31,
+   "vm": 2872845587.67
   },
   {
    "t": "RECR11",
    "n": "FII REC Recebíveis Imobiliários",
    "p": 1.422,
    "s": "Recebíveis (Papel)",
-   "preco": 52.9,
-   "vm": 1398763285.0
+   "preco": 53.9,
+   "vm": 1425204935.0
   },
   {
    "t": "BCFF11",
@@ -234,56 +234,56 @@
    "n": "Fdo. Inv. Imob. Vbi Prime Properties",
    "p": 1.379,
    "s": "Lajes Corporativas",
-   "preco": 63.02,
-   "vm": 1709736822.34
+   "preco": 63.68,
+   "vm": 1727642666.56
   },
   {
    "t": "HSML11",
    "n": "Hsi Mall Fdo Inv Imob",
    "p": 1.345,
    "s": "Shoppings",
-   "preco": 81.85,
-   "vm": 1745858535.6
+   "preco": 82.4,
+   "vm": 1757590022.4
   },
   {
    "t": "KNHF11",
    "n": "Kinea Hedge Fund Fdo De Inv Imob",
    "p": 1.289,
    "s": "Híbrido/Outros",
-   "preco": 87.83,
-   "vm": 1727021930.05
+   "preco": 88.4,
+   "vm": 1738229974.0
   },
   {
    "t": "BTHF11",
    "n": "",
    "p": 1.269,
    "s": "Híbrido/Outros",
-   "preco": 7.82,
-   "vm": 1609723070.8
+   "preco": 7.88,
+   "vm": 1622073887.2
   },
   {
    "t": "BRCO11",
    "n": "Bresco Logística – Fdo Inv Imob",
    "p": 1.22,
    "s": "Logística",
-   "preco": 105.56,
-   "vm": 1902328744.68
+   "preco": 106.5,
+   "vm": 1919268769.5
   },
   {
    "t": "KNSC11",
    "n": "Kinea Securities Fdo. De Inv. Imob. – Fii",
    "p": 1.22,
    "s": "Recebíveis (Papel)",
-   "preco": 8.47,
-   "vm": 1712654200.95
+   "preco": 8.63,
+   "vm": 1745006582.55
   },
   {
    "t": "ALZR11",
    "n": "Alianza Trust Renda Imobiliária",
    "p": 1.21,
    "s": "Logística",
-   "preco": 9.77,
-   "vm": 1606622774.77
+   "preco": 9.85,
+   "vm": 1619778334.85
   },
   {
    "t": "GALG11",
@@ -297,8 +297,8 @@
    "n": "Fundo De Investimento Imobiliário Riza Terrax",
    "p": 1.184,
    "s": "Híbrido/Outros",
-   "preco": 67.12,
-   "vm": 1265327446.4
+   "preco": 68.26,
+   "vm": 1286818407.2
   },
   {
    "t": "LVBI11",
@@ -313,16 +313,16 @@
    "n": "TG Ativo Real",
    "p": 1.12,
    "s": "Híbrido/Outros",
-   "preco": 29.1,
-   "vm": 685827868.8
+   "preco": 29.45,
+   "vm": 694076657.6
   },
   {
    "t": "MCCI11",
    "n": "Fdo Inv. Maua Capital Recebiveis Imob. – Fii",
    "p": 1.081,
    "s": "Recebíveis (Papel)",
-   "preco": 90.4,
-   "vm": 1533186169.6
+   "preco": 90.3,
+   "vm": 1531490167.2
   },
   {
    "t": "BBPO11",
@@ -336,56 +336,56 @@
    "n": "Hedge Top FOFII 3",
    "p": 1.043,
    "s": "Fundos de Fundos",
-   "preco": 5.51,
-   "vm": 1200243300.0
+   "preco": 5.55,
+   "vm": 1208956500.0
   },
   {
    "t": "TVRI11",
    "n": "O Tivio Renda Imobiliária Fundo de Investimento Imobiliário, iniciou suas negociações na B3 em dezembro de 2012. Seu administrador é a Bem Distribuidora de Títulos e Valores Mobiliários LTDA, enquanto a gestão é feita pela BV Distribuidora de Títulos e Valores Mobiliários S.A. Seu objetivo é investir em imóveis comerciais para locação ou ativos de […]",
    "p": 1.032,
    "s": "Híbrido/Outros",
-   "preco": 81.36,
-   "vm": 1295225978.4
+   "preco": 81.68,
+   "vm": 1300320279.2
   },
   {
    "t": "RBVA11",
    "n": "Rio Bravo Renda Varejo",
    "p": 1.011,
    "s": "Shoppings",
-   "preco": 7.64,
-   "vm": 1262648612.52
+   "preco": 7.62,
+   "vm": 1259343249.66
   },
   {
    "t": "PMLL11",
    "n": "Malls Brasil Plural",
    "p": 1.008,
    "s": "Shoppings",
-   "preco": 99.63,
-   "vm": 1768479027.21
+   "preco": 100.24,
+   "vm": 1779306812.08
   },
   {
    "t": "HGCR11",
    "n": "CGHG Recebíveis Imobiliários",
    "p": 0.999,
    "s": "Recebíveis (Papel)",
-   "preco": 88.7,
-   "vm": 1367586002.2
+   "preco": 89.53,
+   "vm": 1380383030.18
   },
   {
    "t": "VILG11",
    "n": "Vinci Logística Fdo Inv Imob",
    "p": 0.996,
    "s": "Logística",
-   "preco": 92.02,
-   "vm": 1380060379.92
+   "preco": 92.99,
+   "vm": 1394607854.04
   },
   {
    "t": "HGRE11",
    "n": "CSHG Real Estate",
    "p": 0.977,
    "s": "Lajes Corporativas",
-   "preco": 112.2,
-   "vm": 1325953457.4
+   "preco": 111.89,
+   "vm": 1322289949.63
   },
   {
    "t": "CVBI11",
@@ -399,8 +399,8 @@
    "n": "Valora RE III",
    "p": 0.956,
    "s": "Recebíveis (Papel)",
-   "preco": 7.87,
-   "vm": 1149817128.69
+   "preco": 8.08,
+   "vm": 1180498398.96
   },
   {
    "t": "RBRR11",
@@ -415,16 +415,16 @@
    "n": "JS Real Estate Multigestão",
    "p": 0.907,
    "s": "Lajes Corporativas",
-   "preco": 59.14,
-   "vm": 1228179777.92
+   "preco": 59.74,
+   "vm": 1240640174.72
   },
   {
    "t": "RBRX11",
    "n": "Fii Rbr Mult",
    "p": 0.841,
    "s": "Híbrido/Outros",
-   "preco": 6.36,
-   "vm": 930813360.72
+   "preco": 6.4,
+   "vm": 936667532.8
   },
   {
    "t": "FEXC11",
@@ -438,32 +438,32 @@
    "n": "BTG Pactual Corporate Office",
    "p": 0.826,
    "s": "Lajes Corporativas",
-   "preco": 39.91,
-   "vm": 1063130641.82
+   "preco": 39.97,
+   "vm": 1064728933.94
   },
   {
    "t": "RBRY11",
    "n": "Fdo Inv Imob Rbr Private Crédito Imob",
    "p": 0.824,
    "s": "Recebíveis (Papel)",
-   "preco": 72.33,
-   "vm": 923618802.96
+   "preco": 71.62,
+   "vm": 914552449.44
   },
   {
    "t": "GARE11",
    "n": "Guardian Logistica",
    "p": 0.815,
    "s": "Logística",
-   "preco": 8.01,
-   "vm": 2316383368.38
+   "preco": 8.15,
+   "vm": 2356869469.7
   },
   {
    "t": "VRTA11",
    "n": "Fator Verita",
    "p": 0.803,
    "s": "Recebíveis (Papel)",
-   "preco": 65.25,
-   "vm": 1017405666.0
+   "preco": 65.57,
+   "vm": 1022395241.68
   },
   {
    "t": "RVBI11",
@@ -477,16 +477,16 @@
    "n": "Hsi Logística",
    "p": 0.771,
    "s": "Logística",
-   "preco": 78.01,
-   "vm": 987611826.67
+   "preco": 78.76,
+   "vm": 997106876.92
   },
   {
    "t": "VGHF11",
    "n": "Valora Hedge Fund",
    "p": 0.766,
    "s": "Recebíveis (Papel)",
-   "preco": 3.92,
-   "vm": 645708997.36
+   "preco": 3.96,
+   "vm": 652297864.68
   },
   {
    "t": "VCJR11",
@@ -516,40 +516,40 @@
    "n": "Fdo Inv Imob Green Towers",
    "p": 0.669,
    "s": "Híbrido/Outros",
-   "preco": 76.0,
-   "vm": 912000000.0
+   "preco": 77.4,
+   "vm": 928800000.0
   },
   {
    "t": "GZIT11",
    "n": "Fii Gazit",
    "p": 0.644,
    "s": "Híbrido/Outros",
-   "preco": 30.75,
-   "vm": 716408457.0
+   "preco": 31.8,
+   "vm": 740871184.8
   },
   {
    "t": "VGIP11",
    "n": "Valora Cri Índice De Preço Fdo Invest. Imob. Fii",
    "p": 0.627,
    "s": "Recebíveis (Papel)",
-   "preco": 64.29,
-   "vm": 757802109.63
+   "preco": 64.63,
+   "vm": 761809773.61
   },
   {
    "t": "BTCI11",
    "n": "O Fundo de Investimento Imobiliário BTG Pactual Crédito Imobiliário (BTCI11) foi constituído em maio de 2008 e é administrado pela BTG Pactual Serviços Financeiros S.A. DTVM. Seu objetivo é investir em empreendimentos imobiliários através da aquisição de ativos como letras hipotecárias (LH), letras de crédito imobiliário (LCI), certificados de recebíveis imobiliários (CRI) e outros ativos […]",
    "p": 0.618,
    "s": "Recebíveis (Papel)",
-   "preco": 7.78,
-   "vm": 774274718.16
+   "preco": 7.89,
+   "vm": 785222047.08
   },
   {
    "t": "SNEL11",
    "n": "",
    "p": 0.588,
    "s": "Híbrido/Outros",
-   "preco": 6.83,
-   "vm": 785774069.84
+   "preco": 6.78,
+   "vm": 780021697.44
   },
   {
    "t": "BTCR11",
@@ -564,8 +564,8 @@
    "n": "Shoppings Aaa Fdo De Inv Imob",
    "p": 0.559,
    "s": "Shoppings",
-   "preco": 9.35,
-   "vm": 1151581941.4
+   "preco": 9.45,
+   "vm": 1163898325.8
   },
   {
    "t": "SDIL11",
@@ -586,104 +586,104 @@
    "n": "Riza Akin",
    "p": 0.501,
    "s": "Híbrido/Outros",
-   "preco": 67.48,
-   "vm": 594356079.8
+   "preco": 68.14,
+   "vm": 600169283.9
   },
   {
    "t": "XPCI11",
    "n": "Xp Credito Imobiliário – Fdo Inv Imob",
    "p": 0.489,
    "s": "Recebíveis (Papel)",
-   "preco": 75.6,
-   "vm": 657837255.6
+   "preco": 75.91,
+   "vm": 660534736.41
   },
   {
    "t": "BPML11",
    "n": "Fdo Inv Imob Btg Pactual Shoppings",
    "p": 0.469,
    "s": "Shoppings",
-   "preco": 81.13,
-   "vm": 603748771.85
+   "preco": 81.99,
+   "vm": 610148672.55
   },
   {
    "t": "KORE11",
    "n": "Kore11",
    "p": 0.467,
    "s": "Híbrido/Outros",
-   "preco": 64.1,
-   "vm": 616962500.0
+   "preco": 64.13,
+   "vm": 617251250.0
   },
   {
    "t": "BBIG11",
    "n": "",
    "p": 0.466,
    "s": "Híbrido/Outros",
-   "preco": 4.95,
-   "vm": 490648920.3
+   "preco": 4.96,
+   "vm": 491640130.24
   },
   {
    "t": "BROF11",
    "n": "Brpr Corporate Offices Fdo De Inv Imob",
    "p": 0.465,
    "s": "Lajes Corporativas",
-   "preco": 60.89,
-   "vm": 706982342.68
+   "preco": 61.49,
+   "vm": 713948829.88
   },
   {
    "t": "RBRP11",
    "n": "RBR Properties",
    "p": 0.427,
    "s": "Lajes Corporativas",
-   "preco": 49.0,
-   "vm": 596780114.0
+   "preco": 50.0,
+   "vm": 608959300.0
   },
   {
    "t": "CCME11",
    "n": "Fii Canuma",
    "p": 0.413,
    "s": "Híbrido/Outros",
-   "preco": 8.8,
-   "vm": 596614066.4
+   "preco": 8.74,
+   "vm": 592546243.22
   },
   {
    "t": "HABT11",
    "n": "Habitat Ii – Fdo Inv Imob",
    "p": 0.411,
    "s": "Recebíveis (Papel)",
-   "preco": 61.49,
-   "vm": 499715886.67
+   "preco": 61.44,
+   "vm": 499309547.52
   },
   {
    "t": "JSAF11",
    "n": "Js Ativos Financeiros Fundo De Investimento Imobil",
    "p": 0.401,
    "s": "Híbrido/Outros",
-   "preco": 6.46,
-   "vm": 500800453.4
+   "preco": 6.53,
+   "vm": 506227083.7
   },
   {
    "t": "TRBL11",
    "n": "O Fundo de Investimento Imobiliário Tellus Rio Bravo Renda Logística – FII (TRBL11) foi estabelecido em 16/11/2012 como um FII de condomínio fechado, administrado pela Rio Bravo Investimentos Distribuidora de Títulos e Valores Mobiliários LTDA. A gestão exclusiva dos Ativos Imobiliários é da responsabilidade da Instituição Administradora. Seu objetivo é investir em empreendimentos imobiliários de […]",
    "p": 0.399,
    "s": "Logística",
-   "preco": 41.61,
-   "vm": 322023618.12
+   "preco": 42.08,
+   "vm": 325660991.36
   },
   {
    "t": "KFOF11",
    "n": "Fundo De Fdo Inv Imob Kinea Fii",
    "p": 0.392,
    "s": "Fundos de Fundos",
-   "preco": 75.42,
-   "vm": 529038492.3
+   "preco": 76.76,
+   "vm": 538438009.4
   },
   {
    "t": "RBRL11",
    "n": "Rbr Log Fundo De Investimento Imobiliário",
    "p": 0.385,
    "s": "Logística",
-   "preco": 66.3,
-   "vm": 443350420.5
+   "preco": 64.8,
+   "vm": 433319868.0
   },
   {
    "t": "XPIN11",
@@ -698,39 +698,39 @@
    "n": "Itri11",
    "p": 0.358,
    "s": "Híbrido/Outros",
-   "preco": 73.11,
-   "vm": 456937500.0
+   "preco": 71.75,
+   "vm": 448437500.0
   },
   {
    "t": "BTAL11",
    "n": "Btg Pactual Agro Logística",
    "p": 0.356,
    "s": "Logística",
-   "preco": 74.9
+   "preco": 75.53
   },
   {
    "t": "AFHI11",
    "n": "Af Invest Cri",
    "p": 0.347,
    "s": "Híbrido/Outros",
-   "preco": 93.19,
-   "vm": 492864297.09
+   "preco": 93.52,
+   "vm": 494609604.72
   },
   {
    "t": "RCRB11",
    "n": "Fdo Inv Imob Rio Bravo Renda Corporativa",
    "p": 0.346,
    "s": "Lajes Corporativas",
-   "preco": 131.95,
-   "vm": 486987205.25
+   "preco": 132.07,
+   "vm": 487430088.65
   },
   {
    "t": "MFII11",
    "n": "Mérito Desenvolvimento Imobiliário",
    "p": 0.311,
    "s": "Híbrido/Outros",
-   "preco": 27.95,
-   "vm": 190060000.0
+   "preco": 28.37,
+   "vm": 192916000.0
   },
   {
    "t": "ARCT11",
@@ -752,64 +752,64 @@
    "n": "Fundo De Investimento Imobiliário Athena I",
    "p": 0.298,
    "s": "Híbrido/Outros",
-   "preco": 79.0,
-   "vm": 540596210.0
+   "preco": 79.31,
+   "vm": 542717536.9
   },
   {
    "t": "HCTR11",
    "n": "Hectare Ce – Fdo Inv Imob",
    "p": 0.296,
    "s": "Recebíveis (Papel)",
-   "preco": 9.28,
-   "vm": 204941394.56
+   "preco": 9.38,
+   "vm": 207149814.76
   },
   {
    "t": "FIIB11",
    "n": "Industrial do Brasil",
    "p": 0.294,
    "s": "Híbrido/Outros",
-   "preco": 416.21,
-   "vm": 285103850.0
+   "preco": 429.64,
+   "vm": 294303400.0
   },
   {
    "t": "VINO11",
    "n": "Vinci Offices Fdo Inv Imob",
    "p": 0.276,
    "s": "Shoppings",
-   "preco": 3.87,
-   "vm": 320537761.65
+   "preco": 3.96,
+   "vm": 327992128.2
   },
   {
    "t": "CLIN11",
    "n": "",
    "p": 0.268,
    "s": "Híbrido/Outros",
-   "preco": 82.01,
-   "vm": 356478033.63
+   "preco": 82.04,
+   "vm": 356608436.52
   },
   {
    "t": "URPR11",
    "n": "Urca Prime Renda Fundo De Investimento Imobiliário",
    "p": 0.267,
    "s": "Recebíveis (Papel)",
-   "preco": 14.4,
-   "vm": 168968088.0
+   "preco": 14.66,
+   "vm": 172018900.7
   },
   {
    "t": "BCRI11",
    "n": "Banestes Recebíveis Imobiliários",
    "p": 0.264,
    "s": "Recebíveis (Papel)",
-   "preco": 50.31,
-   "vm": 314833590.63
+   "preco": 49.52,
+   "vm": 309889870.96
   },
   {
    "t": "HTMX11",
    "n": "Hotel Maxinvest",
    "p": 0.263,
    "s": "Hotéis",
-   "preco": 134.01,
-   "vm": 387033476.94
+   "preco": 133.15,
+   "vm": 384549716.1
   },
   {
    "t": "BARI11",
@@ -824,56 +824,56 @@
    "n": "O Riza Arctium Real Estate Fundo de Investimento Imobiliário (RZAT11) iniciou suas atividades em julho de 2017 como um FII Híbrido Gestão Ativa, administrado pela BTG Pactual Serviços Financeiros S.A. DTVM e gerido pela Riza Gestora de Recursos Ltda. Seu objetivo é rentabilizar os investimentos dos cotistas por meio da aquisição de direitos reais sobre […]",
    "p": 0.258,
    "s": "Híbrido/Outros",
-   "preco": 70.06,
-   "vm": 296707042.52
+   "preco": 70.59,
+   "vm": 298951614.78
   },
   {
    "t": "CACR11",
    "n": "Cartesia Fii",
    "p": 0.257,
    "s": "Recebíveis (Papel)",
-   "preco": 7.84,
-   "vm": 37916780.16
+   "preco": 7.87,
+   "vm": 38061869.88
   },
   {
    "t": "TEPP11",
    "n": "Tellus Properties – Fdo Inv. Imob",
    "p": 0.254,
    "s": "Lajes Corporativas",
-   "preco": 6.35,
-   "vm": 341399437.85
+   "preco": 6.38,
+   "vm": 343012348.58
   },
   {
    "t": "ICRI11",
    "n": "",
    "p": 0.253,
    "s": "Híbrido/Outros",
-   "preco": 87.69,
-   "vm": 338251810.71
+   "preco": 88.18,
+   "vm": 340141916.62
   },
   {
    "t": "SNCI11",
    "n": "Suno Recebíveis Imobiliários Fdo De Inv Imob",
    "p": 0.252,
    "s": "Recebíveis (Papel)",
-   "preco": 74.47,
-   "vm": 312774000.0
+   "preco": 74.38,
+   "vm": 312396000.0
   },
   {
    "t": "MANA11",
    "n": "Fii Manati",
    "p": 0.232,
    "s": "Híbrido/Outros",
-   "preco": 8.46,
-   "vm": 317555744.4
+   "preco": 8.5,
+   "vm": 319057190.0
   },
   {
    "t": "LIFE11",
    "n": "Fii Life",
    "p": 0.231,
    "s": "Híbrido/Outros",
-   "preco": 5.91,
-   "vm": 234990961.44
+   "preco": 5.95,
+   "vm": 236581424.8
   },
   {
    "t": "MCHF11",
@@ -888,24 +888,24 @@
    "n": "Bradesco Carteira Imobiliária Ativa",
    "p": 0.23,
    "s": "Fundos de Fundos",
-   "preco": 80.38,
-   "vm": 298936274.44
+   "preco": 80.58,
+   "vm": 299680082.04
   },
   {
    "t": "VRTM11",
    "n": "Vrtm11",
    "p": 0.228,
    "s": "Híbrido/Outros",
-   "preco": 4.93,
-   "vm": 231568237.85
+   "preco": 4.99,
+   "vm": 234386512.55
   },
   {
    "t": "DEVA11",
    "n": "Devant Recebíveis Imobiliários",
    "p": 0.224,
    "s": "Recebíveis (Papel)",
-   "preco": 13.13,
-   "vm": 184409642.04
+   "preco": 13.16,
+   "vm": 184830989.28
   },
   {
    "t": "PATL11",
@@ -920,32 +920,32 @@
    "n": "Fdo Inv Imob – Fii Ubs (Br) Office",
    "p": 0.222,
    "s": "Recebíveis (Papel)",
-   "preco": 30.9,
-   "vm": 263993933.7
+   "preco": 30.99,
+   "vm": 264762848.07
   },
   {
    "t": "TOPP11",
    "n": "",
    "p": 0.222,
    "s": "Híbrido/Outros",
-   "preco": 61.93,
-   "vm": 280433903.2
+   "preco": 61.83,
+   "vm": 279981079.2
   },
   {
    "t": "CYCR11",
    "n": "Cyrela Crédito – Fundo De Investimento Imobiliário",
    "p": 0.22,
    "s": "Recebíveis (Papel)",
-   "preco": 7.99,
-   "vm": 292030065.55
+   "preco": 7.94,
+   "vm": 290202593.3
   },
   {
    "t": "KCRE11",
    "n": "Fii Kinea Cr",
    "p": 0.217,
    "s": "Recebíveis (Papel)",
-   "preco": 8.13,
-   "vm": 292680000.0
+   "preco": 8.12,
+   "vm": 292320000.0
   },
   {
    "t": "QAGR11",
@@ -959,16 +959,16 @@
    "n": "",
    "p": 0.214,
    "s": "Híbrido/Outros",
-   "preco": 7.55,
-   "vm": 316516301.95
+   "preco": 7.7,
+   "vm": 322804705.3
   },
   {
    "t": "PORD11",
    "n": "Polo Recebíveis Imobiliários II",
    "p": 0.209,
    "s": "Recebíveis (Papel)",
-   "preco": 7.58,
-   "vm": 282610825.0
+   "preco": 7.63,
+   "vm": 284475012.5
   },
   {
    "t": "KISU11",
@@ -983,8 +983,8 @@
    "n": "Hospital Nossa Sra Lourdes",
    "p": 0.204,
    "s": "Saúde",
-   "preco": 185.17,
-   "vm": 239477768.62
+   "preco": 185.0,
+   "vm": 239257910.0
   },
   {
    "t": "BPFF11",
@@ -1007,8 +1007,8 @@
    "n": "Fii Whg Real",
    "p": 0.198,
    "s": "Híbrido/Outros",
-   "preco": 8.1,
-   "vm": 250390261.8
+   "preco": 7.91,
+   "vm": 244516909.98
   },
   {
    "t": "RPRI11",
@@ -1030,16 +1030,16 @@
    "n": "Xp Selection Fdo De Fundos Inv Imob – Fii",
    "p": 0.194,
    "s": "Fundos de Fundos",
-   "preco": 5.85,
-   "vm": 253317519.0
+   "preco": 5.84,
+   "vm": 252884497.6
   },
   {
    "t": "INLG11",
    "n": "",
    "p": 0.191,
    "s": "Híbrido/Outros",
-   "preco": 55.98,
-   "vm": 252587525.94
+   "preco": 55.32,
+   "vm": 249609537.96
   },
   {
    "t": "OUJP11",
@@ -1054,16 +1054,16 @@
    "n": "",
    "p": 0.179,
    "s": "Híbrido/Outros",
-   "preco": 8.34,
-   "vm": 280440656.52
+   "preco": 8.35,
+   "vm": 280776916.3
   },
   {
    "t": "AIEC11",
    "n": "Autonomy Edifícios Corporativos Fund. Inv. Imob.",
    "p": 0.178,
    "s": "Lajes Corporativas",
-   "preco": 73.7,
-   "vm": 355601541.9
+   "preco": 74.9,
+   "vm": 361391526.3
   },
   {
    "t": "VTLT11",
@@ -1086,16 +1086,16 @@
    "n": "",
    "p": 0.149,
    "s": "Recebíveis (Papel)",
-   "preco": 4.4,
-   "vm": 154095638.4
+   "preco": 4.53,
+   "vm": 158648464.08
   },
   {
    "t": "GRUL11",
    "n": "",
    "p": 0.147,
    "s": "Híbrido/Outros",
-   "preco": 7.87,
-   "vm": 194389000.0
+   "preco": 7.82,
+   "vm": 193154000.0
   },
   {
    "t": "MORE11",
@@ -1139,8 +1139,8 @@
    "n": "Hsi Ativos Financeiros Fundo De Investimento Imobi",
    "p": 0.133,
    "s": "Recebíveis (Papel)",
-   "preco": 69.87,
-   "vm": 176516773.2
+   "preco": 70.73,
+   "vm": 178689442.8
   },
   {
    "t": "RBFF11",
@@ -1170,24 +1170,24 @@
    "n": "",
    "p": 0.122,
    "s": "Híbrido/Outros",
-   "preco": 7.49,
-   "vm": 165806879.0
+   "preco": 7.45,
+   "vm": 164921395.0
   },
   {
    "t": "VCRI11",
    "n": "Fii Vinci Cr",
    "p": 0.117,
    "s": "Recebíveis (Papel)",
-   "preco": 6.84,
-   "vm": 140518654.92
+   "preco": 6.9,
+   "vm": 141751274.7
   },
   {
    "t": "SPXS11",
    "n": "Fii Spx Syn",
    "p": 0.113,
    "s": "Híbrido/Outros",
-   "preco": 7.16,
-   "vm": 144553526.4
+   "preco": 7.11,
+   "vm": 143544074.4
   },
   {
    "t": "NCHB11",
@@ -1209,15 +1209,15 @@
    "n": "Bluemacaw Logística",
    "p": 0.1,
    "s": "Fundos de Fundos",
-   "preco": 24.37,
-   "vm": 113198650.0
+   "preco": 24.4,
+   "vm": 113338000.0
   },
   {
    "t": "BTRA11",
    "n": "Fdo Inv Imob Btg Pactual Terras Agrícolas",
    "p": 0.099,
    "s": "Agro",
-   "preco": 60.83
+   "preco": 61.2
   },
   {
    "t": "ARRI11",
@@ -1239,16 +1239,16 @@
    "n": "Fii Kivo",
    "p": 0.094,
    "s": "Híbrido/Outros",
-   "preco": 51.16,
-   "vm": 113715173.76
+   "preco": 51.33,
+   "vm": 114093038.88
   },
   {
    "t": "HOFC11",
    "n": "Rb Capital Office Income Fdo Inv. Imob.",
    "p": 0.091,
    "s": "Híbrido/Outros",
-   "preco": 29.21,
-   "vm": 105130149.15
+   "preco": 31.2,
+   "vm": 112292388.0
   },
   {
    "t": "JPPA11",
@@ -1263,16 +1263,16 @@
    "n": "",
    "p": 0.079,
    "s": "Híbrido/Outros",
-   "preco": 6.94,
-   "vm": 102734499.48
+   "preco": 7.16,
+   "vm": 105991212.72
   },
   {
    "t": "ZAVI11",
    "n": "Zavit Real Estate",
    "p": 0.076,
    "s": "Híbrido/Outros",
-   "preco": 8.56,
-   "vm": 100436363.2
+   "preco": 8.42,
+   "vm": 98793712.4
   },
   {
    "t": "VSLH11",
@@ -1287,16 +1287,16 @@
    "n": "SP Downtown",
    "p": 0.068,
    "s": "Híbrido/Outros",
-   "preco": 21.03,
-   "vm": 37811940.0
+   "preco": 20.92,
+   "vm": 37614160.0
   },
   {
    "t": "IBCR11",
    "n": "Fdo De Inv Imobiliário De Cri Integral Brei",
    "p": 0.064,
    "s": "Híbrido/Outros",
-   "preco": 35.35,
-   "vm": 33880253.05
+   "preco": 36.8,
+   "vm": 35269966.4
   },
   {
    "t": "RELG11",
@@ -1311,8 +1311,8 @@
    "n": "Brazilian Graveyard and Death Care",
    "p": 0.057,
    "s": "Híbrido/Outros",
-   "preco": 6.0,
-   "vm": 43207356.0
+   "preco": 5.65,
+   "vm": 40686926.9
   },
   {
    "t": "VIFI11",
@@ -1326,24 +1326,24 @@
    "n": "Cenesp",
    "p": 0.043,
    "s": "Híbrido/Outros",
-   "preco": 1.65,
-   "vm": 56322461.25
+   "preco": 1.67,
+   "vm": 57005157.75
   },
   {
    "t": "VIUR11",
    "n": "Vinci Imóveis Urbanos",
    "p": 0.037,
    "s": "Híbrido/Outros",
-   "preco": 2.4,
-   "vm": 64670928.0
+   "preco": 2.42,
+   "vm": 65209852.4
   },
   {
    "t": "TORD11",
    "n": "Tordesilhas Ei Fdo. Inv. Imob.",
    "p": 0.031,
    "s": "Híbrido/Outros",
-   "preco": 0.88,
-   "vm": 5140901.04
+   "preco": 0.87,
+   "vm": 5082481.71
   }
  ],
  "rec": {
@@ -1372,7 +1372,7 @@
     "perf_12m_pct": 24.9,
     "cf_pvpa": "0,51",
     "cf_dy12m": "11,16%",
-    "preco_atual": 39.91,
+    "preco_atual": 39.97,
     "pot_atual": 81
    },
    {
@@ -1394,8 +1394,8 @@
     "perf_12m_pct": 7.7,
     "cf_pvpa": "0,60",
     "cf_dy12m": "9,37%",
-    "preco_atual": 59.14,
-    "pot_atual": 60
+    "preco_atual": 59.74,
+    "pot_atual": 58
    },
    {
     "ticker": "HGRE11",
@@ -1416,7 +1416,7 @@
     "perf_12m_pct": 30.1,
     "cf_pvpa": "0,88",
     "cf_dy12m": "9,63%",
-    "preco_atual": 112.2,
+    "preco_atual": 111.89,
     "pot_atual": 18
    },
    {
@@ -1438,8 +1438,8 @@
     "perf_12m_pct": 16,
     "cf_pvpa": "0,90",
     "cf_dy12m": "12,56%",
-    "preco_atual": 6.35,
-    "pot_atual": 55
+    "preco_atual": 6.38,
+    "pot_atual": 54
    },
    {
     "ticker": "PVBI11",
@@ -1460,8 +1460,8 @@
     "perf_12m_pct": 8,
     "cf_pvpa": "0,68",
     "cf_dy12m": "7,40%",
-    "preco_atual": 63.02,
-    "pot_atual": 60
+    "preco_atual": 63.68,
+    "pot_atual": 58
    },
    {
     "ticker": "BRCO11",
@@ -1482,8 +1482,8 @@
     "perf_12m_pct": 19.2,
     "cf_pvpa": "1,00",
     "cf_dy12m": "9,27%",
-    "preco_atual": 105.56,
-    "pot_atual": 26
+    "preco_atual": 106.5,
+    "pot_atual": 24
    },
    {
     "ticker": "BTLG11",
@@ -1504,8 +1504,8 @@
     "perf_12m_pct": 13.7,
     "cf_pvpa": "1,00",
     "cf_dy12m": "9,23%",
-    "preco_atual": 97.64,
-    "pot_atual": 13
+    "preco_atual": 98.6,
+    "pot_atual": 12
    },
    {
     "ticker": "HGLG11",
@@ -1526,8 +1526,8 @@
     "perf_12m_pct": 6.4,
     "cf_pvpa": "0,93",
     "cf_dy12m": "8,51%",
-    "preco_atual": 147.8,
-    "pot_atual": 15
+    "preco_atual": 149.72,
+    "pot_atual": 13
    },
    {
     "ticker": "LVBI11",
@@ -1570,8 +1570,8 @@
     "perf_12m_pct": 30.9,
     "cf_pvpa": "0,85",
     "cf_dy12m": "9,40%",
-    "preco_atual": 92.02,
-    "pot_atual": 18
+    "preco_atual": 92.99,
+    "pot_atual": 17
    },
    {
     "ticker": "HGBS11",
@@ -1592,8 +1592,8 @@
     "perf_12m_pct": 16.4,
     "cf_pvpa": "0,97",
     "cf_dy12m": "9,43%",
-    "preco_atual": 17.67,
-    "pot_atual": 26
+    "preco_atual": 18.0,
+    "pot_atual": 23
    },
    {
     "ticker": "HSML11",
@@ -1614,8 +1614,8 @@
     "perf_12m_pct": 22.5,
     "cf_pvpa": "0,87",
     "cf_dy12m": "9,09%",
-    "preco_atual": 81.85,
-    "pot_atual": 29
+    "preco_atual": 82.4,
+    "pot_atual": 28
    },
    {
     "ticker": "PMLL11",
@@ -1636,7 +1636,7 @@
     "perf_12m_pct": 18.1,
     "cf_pvpa": "0,92",
     "cf_dy12m": "10,15%",
-    "preco_atual": 99.63,
+    "preco_atual": 100.24,
     "pot_atual": 24
    },
    {
@@ -1658,7 +1658,7 @@
     "perf_12m_pct": 19.7,
     "cf_pvpa": "0,92",
     "cf_dy12m": "9,23%",
-    "preco_atual": 104.05,
+    "preco_atual": 104.48,
     "pot_atual": 32
    },
    {
@@ -1680,7 +1680,7 @@
     "perf_12m_pct": 13.2,
     "cf_pvpa": "0,89",
     "cf_dy12m": "13,29%",
-    "preco_atual": 68.48,
+    "preco_atual": 68.55,
     "pot_atual": 36
    },
    {
@@ -1702,7 +1702,7 @@
     "perf_12m_pct": 8.7,
     "cf_pvpa": "0,77",
     "cf_dy12m": "16,40%",
-    "preco_atual": 61.49,
+    "preco_atual": 61.44,
     "pot_atual": 56
    },
    {
@@ -1724,8 +1724,8 @@
     "perf_12m_pct": 18.1,
     "cf_pvpa": "0,98",
     "cf_dy12m": "12,51%",
-    "preco_atual": 88.7,
-    "pot_atual": 11
+    "preco_atual": 89.53,
+    "pot_atual": 10
    },
    {
     "ticker": "KNCR11",
@@ -1746,8 +1746,8 @@
     "perf_12m_pct": 19.8,
     "cf_pvpa": "1,04",
     "cf_dy12m": "13,70%",
-    "preco_atual": 103.77,
-    "pot_atual": -1
+    "preco_atual": 104.31,
+    "pot_atual": -2
    },
    {
     "ticker": "KNIP11",
@@ -1768,8 +1768,8 @@
     "perf_12m_pct": 16,
     "cf_pvpa": "0,99",
     "cf_dy12m": "10,18%",
-    "preco_atual": 88.48,
-    "pot_atual": 6
+    "preco_atual": 89.66,
+    "pot_atual": 4
    },
    {
     "ticker": "KNSC11",
@@ -1790,8 +1790,8 @@
     "perf_12m_pct": 20.1,
     "cf_pvpa": "1,04",
     "cf_dy12m": "12,34%",
-    "preco_atual": 8.47,
-    "pot_atual": 4
+    "preco_atual": 8.63,
+    "pot_atual": 2
    },
    {
     "ticker": "MCCI11",
@@ -1812,7 +1812,7 @@
     "perf_12m_pct": 30.6,
     "cf_pvpa": "1,00",
     "cf_dy12m": "12,40%",
-    "preco_atual": 90.4,
+    "preco_atual": 90.3,
     "pot_atual": 5
    },
    {
@@ -1834,8 +1834,8 @@
     "perf_12m_pct": 20.9,
     "cf_pvpa": "1,06",
     "cf_dy12m": "12,01%",
-    "preco_atual": 8.83,
-    "pot_atual": 6
+    "preco_atual": 8.92,
+    "pot_atual": 5
    },
    {
     "ticker": "RBRR11",
@@ -1878,8 +1878,8 @@
     "perf_12m_pct": 12.3,
     "cf_pvpa": "0,91",
     "cf_dy12m": "13,11%",
-    "preco_atual": 52.9,
-    "pot_atual": 68
+    "preco_atual": 53.9,
+    "pot_atual": 65
    },
    {
     "ticker": "VGIR11",
@@ -1900,8 +1900,8 @@
     "perf_12m_pct": 20.2,
     "cf_pvpa": "0,99",
     "cf_dy12m": "15,77%",
-    "preco_atual": 7.87,
-    "pot_atual": 25
+    "preco_atual": 8.08,
+    "pot_atual": 21
    },
    {
     "ticker": "XPCI11",
@@ -1922,7 +1922,7 @@
     "perf_12m_pct": 19.4,
     "cf_pvpa": "0,95",
     "cf_dy12m": "12,95%",
-    "preco_atual": 75.6,
+    "preco_atual": 75.91,
     "pot_atual": 17
    },
    {
@@ -1944,8 +1944,8 @@
     "perf_12m_pct": 19.6,
     "cf_pvpa": "0,86",
     "cf_dy12m": "14,01%",
-    "preco_atual": 6.7,
-    "pot_atual": 34
+    "preco_atual": 6.69,
+    "pot_atual": 35
    },
    {
     "ticker": "KFOF11",
@@ -1966,8 +1966,8 @@
     "perf_12m_pct": 19.5,
     "cf_pvpa": "0,87",
     "cf_dy12m": "11,65%",
-    "preco_atual": 75.42,
-    "pot_atual": 24
+    "preco_atual": 76.76,
+    "pot_atual": 21
    },
    {
     "ticker": "RBRX11",
@@ -1988,8 +1988,8 @@
     "perf_12m_pct": 23.2,
     "cf_pvpa": "0,85",
     "cf_dy12m": "12,99%",
-    "preco_atual": 6.36,
-    "pot_atual": 55
+    "preco_atual": 6.4,
+    "pot_atual": 54
    },
    {
     "ticker": "HFOF11",
@@ -2010,8 +2010,8 @@
     "perf_12m_pct": 26.6,
     "cf_pvpa": "0,84",
     "cf_dy12m": "10,28%",
-    "preco_atual": 5.51,
-    "pot_atual": 44
+    "preco_atual": 5.55,
+    "pot_atual": 43
    },
    {
     "ticker": "XPSF11",
@@ -2032,7 +2032,7 @@
     "perf_12m_pct": 22.6,
     "cf_pvpa": "0,82",
     "cf_dy12m": "12,12%",
-    "preco_atual": 5.85,
+    "preco_atual": 5.84,
     "pot_atual": 38
    },
    {
@@ -2076,8 +2076,8 @@
     "perf_12m_pct": 28.6,
     "cf_pvpa": "0,99",
     "cf_dy12m": "7,66%",
-    "preco_atual": 154.86,
-    "pot_atual": 11
+    "preco_atual": 158.5,
+    "pot_atual": 9
    },
    {
     "ticker": "RBRP11",
@@ -2098,8 +2098,8 @@
     "perf_12m_pct": 15.3,
     "cf_pvpa": "0,63",
     "cf_dy12m": "9,38%",
-    "preco_atual": 49.0,
-    "pot_atual": 51
+    "preco_atual": 50.0,
+    "pot_atual": 48
    },
    {
     "ticker": "TGAR11",
@@ -2120,8 +2120,8 @@
     "perf_12m_pct": -12.8,
     "cf_pvpa": "0,54",
     "cf_dy12m": "18,19%",
-    "preco_atual": 29.1,
-    "pot_atual": 280
+    "preco_atual": 29.45,
+    "pot_atual": 275
    },
    {
     "ticker": "FGAA11",
@@ -2140,7 +2140,7 @@
     "perf_1m_pct": -1.3,
     "perf_ano_pct": 5,
     "perf_12m_pct": 22.8,
-    "preco_atual": 7.82,
+    "preco_atual": 7.84,
     "pot_atual": 20
    },
    {
@@ -2160,8 +2160,8 @@
     "perf_1m_pct": 1,
     "perf_ano_pct": 2.3,
     "perf_12m_pct": 12.5,
-    "preco_atual": 85.89,
-    "pot_atual": 20
+    "preco_atual": 86.79,
+    "pot_atual": 18
    },
    {
     "ticker": "RZAG11",
@@ -2180,8 +2180,8 @@
     "perf_1m_pct": 1.2,
     "perf_ano_pct": 1.8,
     "perf_12m_pct": 22.1,
-    "preco_atual": 7.74,
-    "pot_atual": 24
+    "preco_atual": 7.84,
+    "pot_atual": 23
    },
    {
     "ticker": "VGIA11",
@@ -2200,8 +2200,8 @@
     "perf_1m_pct": 1.1,
     "perf_ano_pct": 6.6,
     "perf_12m_pct": 33,
-    "preco_atual": 8.05,
-    "pot_atual": 20
+    "preco_atual": 8.11,
+    "pot_atual": 19
    },
    {
     "ticker": "XPCA11",
@@ -2220,8 +2220,8 @@
     "perf_1m_pct": -1.6,
     "perf_ano_pct": 3.1,
     "perf_12m_pct": 26.1,
-    "preco_atual": 6.41,
-    "pot_atual": 50
+    "preco_atual": 6.47,
+    "pot_atual": 49
    },
    {
     "ticker": "BRZP11",
@@ -2240,8 +2240,8 @@
     "perf_1m_pct": null,
     "perf_ano_pct": null,
     "perf_12m_pct": null,
-    "preco_atual": 174.21,
-    "pot_atual": 56
+    "preco_atual": 174.81,
+    "pot_atual": 55
    }
   ]
  },
@@ -3732,7 +3732,7 @@
    "pvpa": "0,89",
    "y1m": "0,90%",
    "y12m": "12,05%",
-   "preco": 134.01
+   "preco": 133.15
   },
   {
    "t": "HGBS11",
@@ -3740,7 +3740,7 @@
    "pvpa": "0,97",
    "y1m": "0,85%",
    "y12m": "9,43%",
-   "preco": 17.67
+   "preco": 18.0
   },
   {
    "t": "RCRB11",
@@ -3748,7 +3748,7 @@
    "pvpa": "0,71",
    "y1m": "0,76%",
    "y12m": "7,66%",
-   "preco": 131.95
+   "preco": 132.07
   },
   {
    "t": "HGLG11",
@@ -3756,7 +3756,7 @@
    "pvpa": "0,93",
    "y1m": "0,71%",
    "y12m": "8,51%",
-   "preco": 147.8
+   "preco": 149.72
   },
   {
    "t": "HGRE11",
@@ -3764,7 +3764,7 @@
    "pvpa": "0,88",
    "y1m": "0,65%",
    "y12m": "9,63%",
-   "preco": 112.2
+   "preco": 111.89
   },
   {
    "t": "KNRI11",
@@ -3772,7 +3772,7 @@
    "pvpa": "0,99",
    "y1m": "0,68%",
    "y12m": "7,66%",
-   "preco": 154.86
+   "preco": 158.5
   },
   {
    "t": "HGCR11",
@@ -3780,7 +3780,7 @@
    "pvpa": "0,98",
    "y1m": "0,99%",
    "y12m": "12,51%",
-   "preco": 88.7
+   "preco": 89.53
   },
   {
    "t": "BTCI11",
@@ -3788,7 +3788,7 @@
    "pvpa": "0,91",
    "y1m": "1,03%",
    "y12m": "12,55%",
-   "preco": 7.78
+   "preco": 7.89
   },
   {
    "t": "VRTA11",
@@ -3796,7 +3796,7 @@
    "pvpa": "0,91",
    "y1m": "1,10%",
    "y12m": "13,25%",
-   "preco": 65.25
+   "preco": 65.57
   },
   {
    "t": "MXRF11",
@@ -3804,7 +3804,7 @@
    "pvpa": "1,06",
    "y1m": "1,01%",
    "y12m": "12,01%",
-   "preco": 8.83
+   "preco": 8.92
   },
   {
    "t": "TVRI11",
@@ -3812,7 +3812,7 @@
    "pvpa": "0,88",
    "y1m": "1,15%",
    "y12m": "13,70%",
-   "preco": 81.36
+   "preco": 81.68
   },
   {
    "t": "KNCR11",
@@ -3820,7 +3820,7 @@
    "pvpa": "1,04",
    "y1m": "1,03%",
    "y12m": "13,70%",
-   "preco": 103.77
+   "preco": 104.31
   },
   {
    "t": "BTLG11",
@@ -3828,7 +3828,7 @@
    "pvpa": "1,00",
    "y1m": "0,79%",
    "y12m": "9,23%",
-   "preco": 97.64
+   "preco": 98.6
   },
   {
    "t": "RBVA11",
@@ -3836,7 +3836,7 @@
    "pvpa": "0,90",
    "y1m": "0,94%",
    "y12m": "11,25%",
-   "preco": 7.64
+   "preco": 7.62
   },
   {
    "t": "PORD11",
@@ -3844,7 +3844,7 @@
    "pvpa": "0,87",
    "y1m": "1,18%",
    "y12m": "14,19%",
-   "preco": 7.58
+   "preco": 7.63
   },
   {
    "t": "MFII11",
@@ -3852,7 +3852,7 @@
    "pvpa": "0,55",
    "y1m": "1,69%",
    "y12m": "23,49%",
-   "preco": 27.95
+   "preco": 28.37
   },
   {
    "t": "HGRU11",
@@ -3868,7 +3868,7 @@
    "pvpa": "0,86",
    "y1m": "1,18%",
    "y12m": "14,01%",
-   "preco": 6.7
+   "preco": 6.69
   },
   {
    "t": "RZAT11",
@@ -3876,7 +3876,7 @@
    "pvpa": "0,93",
    "y1m": "1,76%",
    "y12m": "13,31%",
-   "preco": 70.06
+   "preco": 70.59
   },
   {
    "t": "BCIA11",
@@ -3884,7 +3884,7 @@
    "pvpa": "0,88",
    "y1m": "0,94%",
    "y12m": "11,17%",
-   "preco": 80.38
+   "preco": 80.58
   },
   {
    "t": "GGRC11",
@@ -3892,7 +3892,7 @@
    "pvpa": "0,91",
    "y1m": "0,99%",
    "y12m": "11,94%",
-   "preco": 8.29
+   "preco": 8.31
   },
   {
    "t": "KNHY11",
@@ -3900,7 +3900,7 @@
    "pvpa": "1,01",
    "y1m": "1,15%",
    "y12m": "13,34%",
-   "preco": 93.75
+   "preco": 94.32
   },
   {
    "t": "KNIP11",
@@ -3908,7 +3908,7 @@
    "pvpa": "0,99",
    "y1m": "1,18%",
    "y12m": "10,18%",
-   "preco": 88.48
+   "preco": 89.66
   },
   {
    "t": "BRCR11",
@@ -3916,7 +3916,7 @@
    "pvpa": "0,51",
    "y1m": "0,93%",
    "y12m": "11,16%",
-   "preco": 39.91
+   "preco": 39.97
   },
   {
    "t": "BCRI11",
@@ -3924,7 +3924,7 @@
    "pvpa": "0,72",
    "y1m": "1,14%",
    "y12m": "16,07%",
-   "preco": 50.31
+   "preco": 49.52
   },
   {
    "t": "OUJP11",
@@ -3940,7 +3940,7 @@
    "pvpa": "0,99",
    "y1m": "1,24%",
    "y12m": "15,77%",
-   "preco": 7.87
+   "preco": 8.08
   },
   {
    "t": "RBRY11",
@@ -3948,7 +3948,7 @@
    "pvpa": "0,93",
    "y1m": "1,07%",
    "y12m": "14,90%",
-   "preco": 72.33
+   "preco": 71.62
   },
   {
    "t": "ALZR11",
@@ -3956,7 +3956,7 @@
    "pvpa": "0,98",
    "y1m": "0,80%",
    "y12m": "9,74%",
-   "preco": 9.77
+   "preco": 9.85
   },
   {
    "t": "RECR11",
@@ -3964,7 +3964,7 @@
    "pvpa": "0,91",
    "y1m": "1,30%",
    "y12m": "13,11%",
-   "preco": 52.9
+   "preco": 53.9
   },
   {
    "t": "VISC11",
@@ -3972,7 +3972,7 @@
    "pvpa": "0,92",
    "y1m": "0,79%",
    "y12m": "9,23%",
-   "preco": 104.05
+   "preco": 104.48
   },
   {
    "t": "PMLL11",
@@ -3980,7 +3980,7 @@
    "pvpa": "0,92",
    "y1m": "0,93%",
    "y12m": "10,15%",
-   "preco": 99.63
+   "preco": 100.24
   },
   {
    "t": "TGAR11",
@@ -3988,7 +3988,7 @@
    "pvpa": "0,54",
    "y1m": "1,20%",
    "y12m": "18,19%",
-   "preco": 29.1
+   "preco": 29.45
   },
   {
    "t": "TRBL11",
@@ -3996,7 +3996,7 @@
    "pvpa": "0,81",
    "y1m": "1,30%",
    "y12m": "11,92%",
-   "preco": 41.61
+   "preco": 42.08
   },
   {
    "t": "JSRE11",
@@ -4004,7 +4004,7 @@
    "pvpa": "0,60",
    "y1m": "0,78%",
    "y12m": "9,37%",
-   "preco": 59.14
+   "preco": 59.74
   },
   {
    "t": "SNEL11",
@@ -4012,7 +4012,7 @@
    "pvpa": "1,06",
    "y1m": "1,17%",
    "y12m": "14,08%",
-   "preco": 6.83
+   "preco": 6.78
   },
   {
    "t": "XPML11",
@@ -4020,7 +4020,7 @@
    "pvpa": "0,97",
    "y1m": "0,86%",
    "y12m": "10,34%",
-   "preco": 90.2
+   "preco": 92.35
   },
   {
    "t": "BRCO11",
@@ -4028,7 +4028,7 @@
    "pvpa": "1,00",
    "y1m": "0,82%",
    "y12m": "9,27%",
-   "preco": 105.56
+   "preco": 106.5
   },
   {
    "t": "LVBI11",
@@ -4044,7 +4044,7 @@
    "pvpa": "0,90",
    "y1m": "1,20%",
    "y12m": "14,35%",
-   "preco": 6.68
+   "preco": 6.65
   },
   {
    "t": "XPLG11",
@@ -4052,7 +4052,7 @@
    "pvpa": "0,92",
    "y1m": "0,85%",
    "y12m": "10,17%",
-   "preco": 84.77
+   "preco": 85.95
   },
   {
    "t": "HABT11",
@@ -4060,7 +4060,7 @@
    "pvpa": "0,77",
    "y1m": "1,30%",
    "y12m": "16,40%",
-   "preco": 61.49
+   "preco": 61.44
   },
   {
    "t": "MCCI11",
@@ -4068,7 +4068,7 @@
    "pvpa": "1,00",
    "y1m": "1,05%",
    "y12m": "12,40%",
-   "preco": 90.4
+   "preco": 90.3
   },
   {
    "t": "PCIP11",
@@ -4076,7 +4076,7 @@
    "pvpa": "0,89",
    "y1m": "1,07%",
    "y12m": "13,29%",
-   "preco": 68.48
+   "preco": 68.55
   },
   {
    "t": "TRXF11",
@@ -4084,7 +4084,7 @@
    "pvpa": "0,93",
    "y1m": "1,02%",
    "y12m": "12,89%",
-   "preco": 47.5
+   "preco": 47.18
   },
   {
    "t": "AFHI11",
@@ -4092,7 +4092,7 @@
    "pvpa": "1,01",
    "y1m": "1,07%",
    "y12m": "12,58%",
-   "preco": 93.19
+   "preco": 93.52
   },
   {
    "t": "RBRR11",
@@ -4108,7 +4108,7 @@
    "pvpa": "0,98",
    "y1m": "1,12%",
    "y12m": "13,51%",
-   "preco": 67.12
+   "preco": 68.26
   },
   {
    "t": "RZAK11",
@@ -4116,7 +4116,7 @@
    "pvpa": "0,94",
    "y1m": "1,32%",
    "y12m": "16,05%",
-   "preco": 67.48
+   "preco": 68.14
   },
   {
    "t": "VILG11",
@@ -4124,7 +4124,7 @@
    "pvpa": "0,85",
    "y1m": "0,86%",
    "y12m": "9,40%",
-   "preco": 92.02
+   "preco": 92.99
   },
   {
    "t": "KNSC11",
@@ -4132,7 +4132,7 @@
    "pvpa": "1,04",
    "y1m": "1,09%",
    "y12m": "12,34%",
-   "preco": 8.47
+   "preco": 8.63
   },
   {
    "t": "VGIP11",
@@ -4140,7 +4140,7 @@
    "pvpa": "0,88",
    "y1m": "1,34%",
    "y12m": "13,69%",
-   "preco": 64.29
+   "preco": 64.63
   },
   {
    "t": "CYCR11",
@@ -4148,7 +4148,7 @@
    "pvpa": "0,94",
    "y1m": "1,20%",
    "y12m": "14,55%",
-   "preco": 7.99
+   "preco": 7.94
   },
   {
    "t": "XPCI11",
@@ -4156,7 +4156,7 @@
    "pvpa": "0,95",
    "y1m": "1,07%",
    "y12m": "12,95%",
-   "preco": 75.6
+   "preco": 75.91
   },
   {
    "t": "GTWR11",
@@ -4164,7 +4164,7 @@
    "pvpa": "0,82",
    "y1m": "1,09%",
    "y12m": "12,96%",
-   "preco": 76.0
+   "preco": 77.4
   },
   {
    "t": "VCJR11",
@@ -4180,7 +4180,7 @@
    "pvpa": "0,92",
    "y1m": "1,45%",
    "y12m": "17,45%",
-   "preco": 5.91
+   "preco": 5.95
   },
   {
    "t": "SNCI11",
@@ -4188,7 +4188,7 @@
    "pvpa": "0,91",
    "y1m": "1,14%",
    "y12m": "13,68%",
-   "preco": 74.47
+   "preco": 74.38
   },
   {
    "t": "KNUQ11",
@@ -4196,7 +4196,7 @@
    "pvpa": "1,03",
    "y1m": "1,10%",
    "y12m": "14,69%",
-   "preco": 97.4
+   "preco": 97.37
   },
   {
    "t": "HSAF11",
@@ -4204,7 +4204,7 @@
    "pvpa": "0,91",
    "y1m": "1,16%",
    "y12m": "13,92%",
-   "preco": 69.87
+   "preco": 70.73
   },
   {
    "t": "RBFM11",
@@ -4212,7 +4212,7 @@
    "pvpa": "0,80",
    "y1m": "1,03%",
    "y12m": "12,81%",
-   "preco": 8.91
+   "preco": 8.75
   },
   {
    "t": "WHGR11",
@@ -4220,7 +4220,7 @@
    "pvpa": "0,95",
    "y1m": "1,06%",
    "y12m": "13,11%",
-   "preco": 8.1
+   "preco": 7.91
   },
   {
    "t": "FATN11",
@@ -4228,7 +4228,7 @@
    "pvpa": "0,88",
    "y1m": "0,94%",
    "y12m": "11,33%",
-   "preco": 79.0
+   "preco": 79.31
   },
   {
    "t": "HSML11",
@@ -4236,7 +4236,7 @@
    "pvpa": "0,87",
    "y1m": "0,79%",
    "y12m": "9,09%",
-   "preco": 81.85
+   "preco": 82.4
   },
   {
    "t": "KFOF11",
@@ -4244,7 +4244,7 @@
    "pvpa": "0,87",
    "y1m": "0,99%",
    "y12m": "11,65%",
-   "preco": 75.42
+   "preco": 76.76
   },
   {
    "t": "MANA11",
@@ -4252,7 +4252,7 @@
    "pvpa": "0,98",
    "y1m": "1,19%",
    "y12m": "14,29%",
-   "preco": 8.46
+   "preco": 8.5
   },
   {
    "t": "GARE11",
@@ -4260,7 +4260,7 @@
    "pvpa": "0,89",
    "y1m": "1,00%",
    "y12m": "11,97%",
-   "preco": 8.01
+   "preco": 8.15
   },
   {
    "t": "TEPP11",
@@ -4268,7 +4268,7 @@
    "pvpa": "0,90",
    "y1m": "1,52%",
    "y12m": "12,56%",
-   "preco": 6.35
+   "preco": 6.38
   },
   {
    "t": "KCRE11",
@@ -4276,7 +4276,7 @@
    "pvpa": "0,98",
    "y1m": "1,18%",
    "y12m": "12,43%",
-   "preco": 8.13
+   "preco": 8.12
   },
   {
    "t": "CPSH11",
@@ -4284,7 +4284,7 @@
    "pvpa": "0,87",
    "y1m": "1,09%",
    "y12m": "13,04%",
-   "preco": 9.35
+   "preco": 9.45
   },
   {
    "t": "BTAL11",
@@ -4292,7 +4292,7 @@
    "pvpa": "0,75",
    "y1m": "1,15%",
    "y12m": "13,17%",
-   "preco": 74.9
+   "preco": 75.53
   },
   {
    "t": "HSLG11",
@@ -4300,7 +4300,7 @@
    "pvpa": "0,82",
    "y1m": "0,81%",
    "y12m": "9,28%",
-   "preco": 78.01
+   "preco": 78.76
   },
   {
    "t": "RBRL11",
@@ -4308,7 +4308,7 @@
    "pvpa": "0,81",
    "y1m": "0,73%",
    "y12m": "10,72%",
-   "preco": 66.3
+   "preco": 64.8
   },
   {
    "t": "BTHF11",
@@ -4316,7 +4316,7 @@
    "pvpa": "0,91",
    "y1m": "1,10%",
    "y12m": "12,53%",
-   "preco": 7.82
+   "preco": 7.88
   },
   {
    "t": "RBRX11",
@@ -4324,7 +4324,7 @@
    "pvpa": "0,85",
    "y1m": "1,08%",
    "y12m": "12,99%",
-   "preco": 6.36
+   "preco": 6.4
   },
   {
    "t": "KNHF11",
@@ -4332,7 +4332,7 @@
    "pvpa": "0,98",
    "y1m": "1,00%",
    "y12m": "12,05%",
-   "preco": 87.83
+   "preco": 88.4
   },
   {
    "t": "HFOF11",
@@ -4340,7 +4340,7 @@
    "pvpa": "0,84",
    "y1m": "0,90%",
    "y12m": "10,28%",
-   "preco": 5.51
+   "preco": 5.55
   },
   {
    "t": "RPRI11",
@@ -4356,7 +4356,7 @@
    "pvpa": "0,73",
    "y1m": "1,12%",
    "y12m": "15,04%",
-   "preco": 3.92
+   "preco": 3.96
   },
   {
    "t": "SPXS11",
@@ -4364,7 +4364,7 @@
    "pvpa": "0,88",
    "y1m": "1,16%",
    "y12m": "14,63%",
-   "preco": 7.16
+   "preco": 7.11
   },
   {
    "t": "JSAF11",
@@ -4372,7 +4372,7 @@
    "pvpa": "0,82",
    "y1m": "1,04%",
    "y12m": "13,16%",
-   "preco": 6.46
+   "preco": 6.53
   },
   {
    "t": "BPML11",
@@ -4380,7 +4380,7 @@
    "pvpa": "0,70",
    "y1m": "1,06%",
    "y12m": "16,31%",
-   "preco": 81.13
+   "preco": 81.99
   },
   {
    "t": "XPIN11",
@@ -4396,7 +4396,7 @@
    "pvpa": "0,81",
    "y1m": "1,31%",
    "y12m": "14,10%",
-   "preco": 56.07
+   "preco": 55.96
   },
   {
    "t": "ICRI11",
@@ -4404,7 +4404,7 @@
    "pvpa": "0,93",
    "y1m": "1,15%",
    "y12m": "12,43%",
-   "preco": 87.69
+   "preco": 88.18
   },
   {
    "t": "CLIN11",
@@ -4412,7 +4412,7 @@
    "pvpa": "0,94",
    "y1m": "1,04%",
    "y12m": "12,97%",
-   "preco": 82.01
+   "preco": 82.04
   },
   {
    "t": "XPSF11",
@@ -4420,7 +4420,7 @@
    "pvpa": "0,82",
    "y1m": "1,06%",
    "y12m": "12,12%",
-   "preco": 5.85
+   "preco": 5.84
   },
   {
    "t": "KIVO11",
@@ -4428,7 +4428,7 @@
    "pvpa": "0,73",
    "y1m": "1,37%",
    "y12m": "18,14%",
-   "preco": 51.16
+   "preco": 51.33
   },
   {
    "t": "SNFF11",
@@ -4444,7 +4444,7 @@
    "pvpa": "0,27",
    "y1m": "4,69%",
    "y12m": "56,61%",
-   "preco": 7.84
+   "preco": 7.87
   },
   {
    "t": "URPR11",
@@ -4452,7 +4452,7 @@
    "pvpa": "0,30",
    "y1m": "1,17%",
    "y12m": "17,51%",
-   "preco": 14.4
+   "preco": 14.66
   },
   {
    "t": "KISU11",
@@ -4468,7 +4468,7 @@
    "pvpa": "0,63",
    "y1m": "0,78%",
    "y12m": "9,38%",
-   "preco": 49.0
+   "preco": 50.0
   },
   {
    "t": "PSEC11",
@@ -4476,7 +4476,7 @@
    "pvpa": "0,79",
    "y1m": "0,93%",
    "y12m": "13,54%",
-   "preco": 44.5
+   "preco": 44.85
   },
   {
    "t": "PVBI11",
@@ -4484,7 +4484,7 @@
    "pvpa": "0,68",
    "y1m": "0,54%",
    "y12m": "7,40%",
-   "preco": 63.02
+   "preco": 63.68
   },
   {
    "t": "ITRI11",
@@ -4492,7 +4492,7 @@
    "pvpa": "0,88",
    "y1m": "1,01%",
    "y12m": "12,52%",
-   "preco": 73.11
+   "preco": 71.75
   },
   {
    "t": "KORE11",
@@ -4500,7 +4500,7 @@
    "pvpa": "0,64",
    "y1m": "0,89%",
    "y12m": "18,31%",
-   "preco": 64.1
+   "preco": 64.13
   },
   {
    "t": "VRTM11",
@@ -4508,7 +4508,7 @@
    "pvpa": "0,76",
    "y1m": "1,24%",
    "y12m": "14,94%",
-   "preco": 4.93
+   "preco": 4.99
   },
   {
    "t": "VGRI11",
@@ -4516,7 +4516,7 @@
    "pvpa": "0,72",
    "y1m": "1,19%",
    "y12m": "21,43%",
-   "preco": 4.4
+   "preco": 4.53
   },
   {
    "t": "AZPL11",
@@ -4524,7 +4524,7 @@
    "pvpa": "0,89",
    "y1m": "0,98%",
    "y12m": "12,19%",
-   "preco": 7.55
+   "preco": 7.7
   },
   {
    "t": "HCTR11",
@@ -4532,7 +4532,7 @@
    "pvpa": "0,16",
    "y1m": "1,56%",
    "y12m": "21,23%",
-   "preco": 9.28
+   "preco": 9.38
   },
   {
    "t": "BBIG11",
@@ -4540,7 +4540,7 @@
    "pvpa": "0,71",
    "y1m": "1,03%",
    "y12m": "13,86%",
-   "preco": 4.95
+   "preco": 4.96
   },
   {
    "t": "GZIT11",
@@ -4548,7 +4548,7 @@
    "pvpa": "0,47",
    "y1m": "1,03%",
    "y12m": "20,00%",
-   "preco": 30.75
+   "preco": 31.8
   },
   {
    "t": "VINO11",
@@ -4556,7 +4556,7 @@
    "pvpa": "0,49",
    "y1m": "0,82%",
    "y12m": "12,35%",
-   "preco": 3.87
+   "preco": 3.96
   },
   {
    "t": "TOPP11",
@@ -4564,7 +4564,7 @@
    "pvpa": "0,59",
    "y1m": "1,34%",
    "y12m": "16,03%",
-   "preco": 61.93
+   "preco": 61.83
   },
   {
    "t": "DEVA11",
@@ -4572,7 +4572,7 @@
    "pvpa": "0,19",
    "y1m": "1,64%",
    "y12m": "23,44%",
-   "preco": 13.13
+   "preco": 13.16
   },
   {
    "t": "BROF11",
@@ -4580,7 +4580,7 @@
    "pvpa": "0,49",
    "y1m": "1,03%",
    "y12m": "11,87%",
-   "preco": 60.89
+   "preco": 61.49
   }
  ],
  "casas": {
@@ -5044,7 +5044,7 @@
    "n_casas": 4,
    "pvpa": "1,00",
    "dy12m": "9,27%",
-   "preco": 105.56
+   "preco": 106.5
   },
   {
    "t": "KNCR11",
@@ -5059,7 +5059,7 @@
    "n_casas": 4,
    "pvpa": "1,04",
    "dy12m": "13,70%",
-   "preco": 103.77
+   "preco": 104.31
   },
   {
    "t": "MCCI11",
@@ -5074,7 +5074,7 @@
    "n_casas": 4,
    "pvpa": "1,00",
    "dy12m": "12,40%",
-   "preco": 90.4
+   "preco": 90.3
   },
   {
    "t": "PVBI11",
@@ -5088,7 +5088,7 @@
    "n_casas": 3,
    "pvpa": "0,68",
    "dy12m": "7,40%",
-   "preco": 63.02
+   "preco": 63.68
   },
   {
    "t": "BTLG11",
@@ -5101,7 +5101,7 @@
    "n_casas": 2,
    "pvpa": "1,00",
    "dy12m": "9,23%",
-   "preco": 97.64
+   "preco": 98.6
   },
   {
    "t": "HGBS11",
@@ -5114,7 +5114,7 @@
    "n_casas": 2,
    "pvpa": "0,97",
    "dy12m": "9,43%",
-   "preco": 17.67
+   "preco": 18.0
   },
   {
    "t": "HSML11",
@@ -5127,7 +5127,7 @@
    "n_casas": 2,
    "pvpa": "0,87",
    "dy12m": "9,09%",
-   "preco": 81.85
+   "preco": 82.4
   },
   {
    "t": "KNIP11",
@@ -5140,7 +5140,7 @@
    "n_casas": 2,
    "pvpa": "0,99",
    "dy12m": "10,18%",
-   "preco": 88.48
+   "preco": 89.66
   },
   {
    "t": "PCIP11",
@@ -5153,7 +5153,7 @@
    "n_casas": 2,
    "pvpa": "0,89",
    "dy12m": "13,29%",
-   "preco": 68.48
+   "preco": 68.55
   },
   {
    "t": "RBRR11",
@@ -5179,7 +5179,7 @@
    "n_casas": 2,
    "pvpa": "0,93",
    "dy12m": "12,89%",
-   "preco": 47.5
+   "preco": 47.18
   },
   {
    "t": "XPML11",
@@ -5192,7 +5192,7 @@
    "n_casas": 2,
    "pvpa": "0,97",
    "dy12m": "10,34%",
-   "preco": 90.2
+   "preco": 92.35
   },
   {
    "t": "BRCR11",
@@ -5204,7 +5204,7 @@
    "n_casas": 1,
    "pvpa": "0,51",
    "dy12m": "11,16%",
-   "preco": 39.91
+   "preco": 39.97
   },
   {
    "t": "BTCI11",
@@ -5216,7 +5216,7 @@
    "n_casas": 1,
    "pvpa": "0,91",
    "dy12m": "12,55%",
-   "preco": 7.78
+   "preco": 7.89
   },
   {
    "t": "CPTS11",
@@ -5228,7 +5228,7 @@
    "n_casas": 1,
    "pvpa": "0,86",
    "dy12m": "14,01%",
-   "preco": 6.7
+   "preco": 6.69
   },
   {
    "t": "GZIT11",
@@ -5240,7 +5240,7 @@
    "n_casas": 1,
    "pvpa": "0,47",
    "dy12m": "20,00%",
-   "preco": 30.75
+   "preco": 31.8
   },
   {
    "t": "HGCR11",
@@ -5252,7 +5252,7 @@
    "n_casas": 1,
    "pvpa": "0,98",
    "dy12m": "12,51%",
-   "preco": 88.7
+   "preco": 89.53
   },
   {
    "t": "HGLG11",
@@ -5264,7 +5264,7 @@
    "n_casas": 1,
    "pvpa": "0,93",
    "dy12m": "8,51%",
-   "preco": 147.8
+   "preco": 149.72
   },
   {
    "t": "JSAF11",
@@ -5276,7 +5276,7 @@
    "n_casas": 1,
    "pvpa": "0,82",
    "dy12m": "13,16%",
-   "preco": 6.46
+   "preco": 6.53
   },
   {
    "t": "JSRE11",
@@ -5288,7 +5288,7 @@
    "n_casas": 1,
    "pvpa": "0,60",
    "dy12m": "9,37%",
-   "preco": 59.14
+   "preco": 59.74
   },
   {
    "t": "KNHY11",
@@ -5300,7 +5300,7 @@
    "n_casas": 1,
    "pvpa": "1,01",
    "dy12m": "13,34%",
-   "preco": 93.75
+   "preco": 94.32
   },
   {
    "t": "KNRI11",
@@ -5312,7 +5312,7 @@
    "n_casas": 1,
    "pvpa": "0,99",
    "dy12m": "7,66%",
-   "preco": 154.86
+   "preco": 158.5
   },
   {
    "t": "LVBI11",
@@ -5336,7 +5336,7 @@
    "n_casas": 1,
    "pvpa": "0,85",
    "dy12m": "12,99%",
-   "preco": 6.36
+   "preco": 6.4
   },
   {
    "t": "RBRY11",
@@ -5348,7 +5348,7 @@
    "n_casas": 1,
    "pvpa": "0,93",
    "dy12m": "14,90%",
-   "preco": 72.33
+   "preco": 71.62
   },
   {
    "t": "RECR11",
@@ -5360,7 +5360,7 @@
    "n_casas": 1,
    "pvpa": "0,91",
    "dy12m": "13,11%",
-   "preco": 52.9
+   "preco": 53.9
   },
   {
    "t": "RZTR11",
@@ -5372,7 +5372,7 @@
    "n_casas": 1,
    "pvpa": "0,98",
    "dy12m": "13,51%",
-   "preco": 67.12
+   "preco": 68.26
   },
   {
    "t": "VGIP11",
@@ -5384,7 +5384,7 @@
    "n_casas": 1,
    "pvpa": "0,88",
    "dy12m": "13,69%",
-   "preco": 64.29
+   "preco": 64.63
   },
   {
    "t": "VILG11",
@@ -5396,7 +5396,7 @@
    "n_casas": 1,
    "pvpa": "0,85",
    "dy12m": "9,40%",
-   "preco": 92.02
+   "preco": 92.99
   },
   {
    "t": "VISC11",
@@ -5408,7 +5408,7 @@
    "n_casas": 1,
    "pvpa": "0,92",
    "dy12m": "9,23%",
-   "preco": 104.05
+   "preco": 104.48
   },
   {
    "t": "XPCI11",
@@ -5420,7 +5420,7 @@
    "n_casas": 1,
    "pvpa": "0,95",
    "dy12m": "12,95%",
-   "preco": 75.6
+   "preco": 75.91
   },
   {
    "t": "XPLG11",
@@ -5432,7 +5432,7 @@
    "n_casas": 1,
    "pvpa": "0,92",
    "dy12m": "10,17%",
-   "preco": 84.77
+   "preco": 85.95
   }
  ],
  "precoFonte": {
@@ -5442,7 +5442,7 @@
  "mercado": {
   "fonte": "Yahoo Finance",
   "completo": false,
-  "atualizado_em": "29/12/2026 00:58 (BRT)",
+  "atualizado_em": "29/12/2026 23:12 (BRT)",
   "sem_cotacao": [
    "ARCT11",
    "BBPO11",
@@ -5471,40 +5471,40 @@
   ],
   "fundos": {
    "AFHI11": {
-    "preco": 93.19,
+    "preco": 93.52,
     "prov12m": 11.96,
     "cotas": 5288811.0,
     "vpa": 95.52,
-    "vm": 492864297.09,
-    "pvp": 0.9756,
-    "dy12m": 12.83
+    "vm": 494609604.72,
+    "pvp": 0.9791,
+    "dy12m": 12.79
    },
    "AIEC11": {
-    "preco": 73.7,
+    "preco": 74.9,
     "prov12m": 3.94,
     "cotas": 4824987.0,
     "vpa": 75.74,
-    "vm": 355601541.9,
-    "pvp": 0.9731,
-    "dy12m": 5.35
+    "vm": 361391526.3,
+    "pvp": 0.9889,
+    "dy12m": 5.26
    },
    "AJFI11": {
-    "preco": 8.34,
+    "preco": 8.35,
     "prov12m": 0.67,
     "cotas": 33625978.0,
     "vpa": 10.45,
-    "vm": 280440656.52,
-    "pvp": 0.7981,
-    "dy12m": 8.03
+    "vm": 280776916.3,
+    "pvp": 0.799,
+    "dy12m": 8.02
    },
    "ALZR11": {
-    "preco": 9.77,
+    "preco": 9.85,
     "prov12m": 1.01,
     "cotas": 164444501.0,
     "vpa": 10.78,
-    "vm": 1606622774.77,
-    "pvp": 0.9063,
-    "dy12m": 10.34
+    "vm": 1619778334.85,
+    "pvp": 0.9137,
+    "dy12m": 10.25
    },
    "ARRI11": {
     "preco": 2.88,
@@ -5516,13 +5516,13 @@
     "dy12m": 28.47
    },
    "AZPL11": {
-    "preco": 7.55,
+    "preco": 7.7,
     "prov12m": 0.92,
     "cotas": 41922689.0,
     "vpa": 8.64,
-    "vm": 316516301.95,
-    "pvp": 0.8738,
-    "dy12m": 12.19
+    "vm": 322804705.3,
+    "pvp": 0.8912,
+    "dy12m": 11.95
    },
    "BARI11": {
     "preco": 79.2,
@@ -5533,169 +5533,169 @@
     "pvp": 1.0092
    },
    "BBIG11": {
-    "preco": 4.95,
+    "preco": 4.96,
     "prov12m": 0.64,
     "cotas": 99120994.0,
     "vpa": 9.74,
-    "vm": 490648920.3,
-    "pvp": 0.5082,
-    "dy12m": 12.93
+    "vm": 491640130.24,
+    "pvp": 0.5092,
+    "dy12m": 12.9
    },
    "BCIA11": {
-    "preco": 80.38,
+    "preco": 80.58,
     "prov12m": 10.43,
     "cotas": 3719038.0,
     "vpa": 97.68,
-    "vm": 298936274.44,
-    "pvp": 0.8229,
-    "dy12m": 12.98
+    "vm": 299680082.04,
+    "pvp": 0.8249,
+    "dy12m": 12.94
    },
    "BCRI11": {
-    "preco": 50.31,
+    "preco": 49.52,
     "prov12m": 8.95,
     "cotas": 6257873.0,
     "vpa": 84.82,
-    "vm": 314833590.63,
-    "pvp": 0.5931,
-    "dy12m": 17.79
+    "vm": 309889870.96,
+    "pvp": 0.5838,
+    "dy12m": 18.07
    },
    "BLMG11": {
-    "preco": 24.37,
+    "preco": 24.4,
     "prov12m": 4.74,
     "cotas": 4645000.0,
     "vpa": 45.69,
-    "vm": 113198650.0,
-    "pvp": 0.5334,
-    "dy12m": 19.45
+    "vm": 113338000.0,
+    "pvp": 0.534,
+    "dy12m": 19.43
    },
    "BPML11": {
-    "preco": 81.13,
+    "preco": 81.99,
     "prov12m": 11.04,
     "cotas": 7441745.0,
     "vpa": 119.45,
-    "vm": 603748771.85,
-    "pvp": 0.6792,
-    "dy12m": 13.61
+    "vm": 610148672.55,
+    "pvp": 0.6864,
+    "dy12m": 13.47
    },
    "BRCO11": {
-    "preco": 105.56,
+    "preco": 106.5,
     "prov12m": 11.08,
     "cotas": 18021303.0,
     "vpa": 114.87,
-    "vm": 1902328744.68,
-    "pvp": 0.919,
-    "dy12m": 10.5
+    "vm": 1919268769.5,
+    "pvp": 0.9271,
+    "dy12m": 10.4
    },
    "BRCR11": {
-    "preco": 39.91,
+    "preco": 39.97,
     "prov12m": 4.92,
     "cotas": 26638202.0,
     "vpa": 80.72,
-    "vm": 1063130641.82,
-    "pvp": 0.4944,
-    "dy12m": 12.33
+    "vm": 1064728933.94,
+    "pvp": 0.4952,
+    "dy12m": 12.31
    },
    "BROF11": {
-    "preco": 60.89,
+    "preco": 61.49,
     "prov12m": 7.26,
     "cotas": 11610812.0,
     "vpa": 108.45,
-    "vm": 706982342.68,
-    "pvp": 0.5615,
-    "dy12m": 11.92
+    "vm": 713948829.88,
+    "pvp": 0.567,
+    "dy12m": 11.81
    },
    "BRZP11": {
-    "preco": 174.21,
+    "preco": 174.81,
     "prov12m": 11.52,
     "cotas": null,
     "vpa": null,
-    "dy12m": 6.61
+    "dy12m": 6.59
    },
    "BTAL11": {
-    "preco": 74.9,
+    "preco": 75.53,
     "prov12m": 10.95,
     "cotas": null,
     "vpa": null,
-    "dy12m": 14.62
+    "dy12m": 14.5
    },
    "BTCI11": {
-    "preco": 7.78,
+    "preco": 7.89,
     "prov12m": 1.16,
     "cotas": 99521172.0,
     "vpa": 10.13,
-    "vm": 774274718.16,
-    "pvp": 0.768,
-    "dy12m": 14.91
+    "vm": 785222047.08,
+    "pvp": 0.7789,
+    "dy12m": 14.7
    },
    "BTHF11": {
-    "preco": 7.82,
+    "preco": 7.88,
     "prov12m": 1.22,
     "cotas": 205846940.0,
     "vpa": 9.86,
-    "vm": 1609723070.8,
-    "pvp": 0.7931,
-    "dy12m": 15.6
+    "vm": 1622073887.2,
+    "pvp": 0.7992,
+    "dy12m": 15.48
    },
    "BTLG11": {
-    "preco": 97.64,
+    "preco": 98.6,
     "prov12m": 9.67,
     "cotas": 69389648.0,
     "vpa": 107.04,
-    "vm": 6775205230.72,
-    "pvp": 0.9122,
-    "dy12m": 9.9
+    "vm": 6841819292.8,
+    "pvp": 0.9212,
+    "dy12m": 9.81
    },
    "BTRA11": {
-    "preco": 60.83,
+    "preco": 61.2,
     "prov12m": 11.2,
     "cotas": null,
     "vpa": null,
-    "dy12m": 18.41
+    "dy12m": 18.3
    },
    "CACR11": {
-    "preco": 7.84,
+    "preco": 7.87,
     "prov12m": 6.39,
     "cotas": 4836324.0,
     "vpa": 92.59,
-    "vm": 37916780.16,
-    "pvp": 0.0847,
-    "dy12m": 81.51,
+    "vm": 38061869.88,
+    "pvp": 0.085,
+    "dy12m": 81.19,
     "dy_atipico": true
    },
    "CARE11": {
-    "preco": 6.0,
+    "preco": 5.65,
     "prov12m": null,
     "cotas": 7201226.0,
     "vpa": 34.58,
-    "vm": 43207356.0,
-    "pvp": 0.1735
+    "vm": 40686926.9,
+    "pvp": 0.1634
    },
    "CCME11": {
-    "preco": 8.8,
+    "preco": 8.74,
     "prov12m": 1.04,
     "cotas": 67797053.0,
     "vpa": 10.52,
-    "vm": 596614066.4,
-    "pvp": 0.8365,
-    "dy12m": 11.82
+    "vm": 592546243.22,
+    "pvp": 0.8308,
+    "dy12m": 11.9
    },
    "CLIN11": {
-    "preco": 82.01,
+    "preco": 82.04,
     "prov12m": 12.0,
     "cotas": 4346763.0,
     "vpa": 98.77,
-    "vm": 356478033.63,
-    "pvp": 0.8303,
+    "vm": 356608436.52,
+    "pvp": 0.8306,
     "dy12m": 14.63
    },
    "CNES11": {
-    "preco": 1.65,
+    "preco": 1.67,
     "prov12m": 0.05,
     "cotas": 34134825.0,
     "vpa": 6.39,
-    "vm": 56322461.25,
-    "pvp": 0.2582,
-    "dy12m": 3.03
+    "vm": 57005157.75,
+    "pvp": 0.2613,
+    "dy12m": 2.99
    },
    "CPFF11": {
     "preco": 69.9,
@@ -5706,155 +5706,155 @@
     "pvp": 1.1186
    },
    "CPSH11": {
-    "preco": 9.35,
+    "preco": 9.45,
     "prov12m": 1.32,
     "cotas": 123163844.0,
     "vpa": 11.1,
-    "vm": 1151581941.4,
-    "pvp": 0.8423,
-    "dy12m": 14.12
+    "vm": 1163898325.8,
+    "pvp": 0.8514,
+    "dy12m": 13.97
    },
    "CPTS11": {
-    "preco": 6.7,
+    "preco": 6.69,
     "prov12m": 1.08,
     "cotas": 363503147.0,
     "vpa": 8.65,
-    "vm": 2435471084.9,
-    "pvp": 0.7746,
-    "dy12m": 16.12
+    "vm": 2431836053.43,
+    "pvp": 0.7734,
+    "dy12m": 16.14
    },
    "CYCR11": {
-    "preco": 7.99,
+    "preco": 7.94,
     "prov12m": 1.27,
     "cotas": 36549445.0,
     "vpa": 9.51,
-    "vm": 292030065.55,
-    "pvp": 0.8402,
-    "dy12m": 15.89
+    "vm": 290202593.3,
+    "pvp": 0.8349,
+    "dy12m": 15.99
    },
    "DEVA11": {
-    "preco": 13.13,
+    "preco": 13.16,
     "prov12m": 3.62,
     "cotas": 14044908.0,
     "vpa": 94.49,
-    "vm": 184409642.04,
-    "pvp": 0.139,
-    "dy12m": 27.57
+    "vm": 184830989.28,
+    "pvp": 0.1393,
+    "dy12m": 27.51
    },
    "FATN11": {
-    "preco": 79.0,
+    "preco": 79.31,
     "prov12m": 9.6,
     "cotas": 6842990.0,
     "vpa": 97.15,
-    "vm": 540596210.0,
-    "pvp": 0.8132,
-    "dy12m": 12.15
+    "vm": 542717536.9,
+    "pvp": 0.8164,
+    "dy12m": 12.1
    },
    "FGAA11": {
-    "preco": 7.82,
+    "preco": 7.84,
     "prov12m": 1.35,
     "cotas": null,
     "vpa": null,
-    "dy12m": 17.26
+    "dy12m": 17.22
    },
    "FIIB11": {
-    "preco": 416.21,
+    "preco": 429.64,
     "prov12m": 36.47,
     "cotas": 685000.0,
     "vpa": 595.42,
-    "vm": 285103850.0,
-    "pvp": 0.699,
-    "dy12m": 8.76
+    "vm": 294303400.0,
+    "pvp": 0.7216,
+    "dy12m": 8.49
    },
    "GARE11": {
-    "preco": 8.01,
+    "preco": 8.15,
     "prov12m": 1.0,
     "cotas": 289186438.0,
     "vpa": 9.07,
-    "vm": 2316383368.38,
-    "pvp": 0.8831,
-    "dy12m": 12.48
+    "vm": 2356869469.7,
+    "pvp": 0.8986,
+    "dy12m": 12.27
    },
    "GGRC11": {
-    "preco": 8.29,
+    "preco": 8.31,
     "prov12m": 1.2,
     "cotas": 345709457.0,
     "vpa": 10.93,
-    "vm": 2865931398.53,
-    "pvp": 0.7585,
-    "dy12m": 14.48
+    "vm": 2872845587.67,
+    "pvp": 0.7603,
+    "dy12m": 14.44
    },
    "GRUL11": {
-    "preco": 7.87,
+    "preco": 7.82,
     "prov12m": 0.96,
     "cotas": 24700000.0,
     "vpa": 9.69,
-    "vm": 194389000.0,
-    "pvp": 0.8122,
-    "dy12m": 12.2
+    "vm": 193154000.0,
+    "pvp": 0.807,
+    "dy12m": 12.28
    },
    "GTWR11": {
-    "preco": 76.0,
+    "preco": 77.4,
     "prov12m": 10.8,
     "cotas": 12000000.0,
     "vpa": 101.38,
-    "vm": 912000000.0,
-    "pvp": 0.7497,
-    "dy12m": 14.21
+    "vm": 928800000.0,
+    "pvp": 0.7635,
+    "dy12m": 13.95
    },
    "GZIT11": {
-    "preco": 30.75,
+    "preco": 31.8,
     "prov12m": 5.16,
     "cotas": 23297836.0,
     "vpa": 86.89,
-    "vm": 716408457.0,
-    "pvp": 0.3539,
-    "dy12m": 16.78
+    "vm": 740871184.8,
+    "pvp": 0.366,
+    "dy12m": 16.23
    },
    "HABT11": {
-    "preco": 61.49,
+    "preco": 61.44,
     "prov12m": 11.36,
     "cotas": 8126783.0,
     "vpa": 94.3,
-    "vm": 499715886.67,
-    "pvp": 0.6521,
-    "dy12m": 18.47
+    "vm": 499309547.52,
+    "pvp": 0.6515,
+    "dy12m": 18.49
    },
    "HCTR11": {
-    "preco": 9.28,
+    "preco": 9.38,
     "prov12m": 3.04,
     "cotas": 22084202.0,
     "vpa": 101.33,
-    "vm": 204941394.56,
-    "pvp": 0.0916,
-    "dy12m": 32.76
+    "vm": 207149814.76,
+    "pvp": 0.0926,
+    "dy12m": 32.41
    },
    "HFOF11": {
-    "preco": 5.51,
+    "preco": 5.55,
     "prov12m": 0.72,
     "cotas": 217830000.0,
     "vpa": 7.56,
-    "vm": 1200243300.0,
-    "pvp": 0.7288,
-    "dy12m": 13.07
+    "vm": 1208956500.0,
+    "pvp": 0.7341,
+    "dy12m": 12.97
    },
    "HGBS11": {
-    "preco": 17.67,
+    "preco": 18.0,
     "prov12m": 2.01,
     "cotas": 144355726.0,
     "vpa": 20.18,
-    "vm": 2550765678.42,
-    "pvp": 0.8756,
-    "dy12m": 11.38
+    "vm": 2598403068.0,
+    "pvp": 0.892,
+    "dy12m": 11.17
    },
    "HGCR11": {
-    "preco": 88.7,
+    "preco": 89.53,
     "prov12m": 11.7,
     "cotas": 15418106.0,
     "vpa": 97.4,
-    "vm": 1367586002.2,
-    "pvp": 0.9107,
-    "dy12m": 13.19
+    "vm": 1380383030.18,
+    "pvp": 0.9192,
+    "dy12m": 13.07
    },
    "HGFF11": {
     "preco": 62.38,
@@ -5865,13 +5865,13 @@
     "pvp": 0.8764
    },
    "HGLG11": {
-    "preco": 147.8,
+    "preco": 149.72,
     "prov12m": 13.55,
     "cotas": 45601745.0,
     "vpa": 166.43,
-    "vm": 6739937911.0,
-    "pvp": 0.8881,
-    "dy12m": 9.17
+    "vm": 6827493261.4,
+    "pvp": 0.8996,
+    "dy12m": 9.05
    },
    "HGPO11": {
     "preco": 153.42,
@@ -5884,13 +5884,13 @@
     "dy_atipico": true
    },
    "HGRE11": {
-    "preco": 112.2,
+    "preco": 111.89,
     "prov12m": 11.5,
     "cotas": 11817767.0,
     "vpa": 146.64,
-    "vm": 1325953457.4,
-    "pvp": 0.7651,
-    "dy12m": 10.25
+    "vm": 1322289949.63,
+    "pvp": 0.763,
+    "dy12m": 10.28
    },
    "HGRU11": {
     "preco": 119.3,
@@ -5902,75 +5902,75 @@
     "dy12m": 9.97
    },
    "HOFC11": {
-    "preco": 29.21,
+    "preco": 31.2,
     "prov12m": null,
     "cotas": 3599115.0,
     "vpa": 64.25,
-    "vm": 105130149.15,
-    "pvp": 0.4546
+    "vm": 112292388.0,
+    "pvp": 0.4856
    },
    "HSAF11": {
-    "preco": 69.87,
+    "preco": 70.73,
     "prov12m": 10.45,
     "cotas": 2526360.0,
     "vpa": 88.63,
-    "vm": 176516773.2,
-    "pvp": 0.7883,
-    "dy12m": 14.96
+    "vm": 178689442.8,
+    "pvp": 0.798,
+    "dy12m": 14.77
    },
    "HSLG11": {
-    "preco": 78.01,
+    "preco": 78.76,
     "prov12m": 8.64,
     "cotas": 12660067.0,
     "vpa": 110.2,
-    "vm": 987611826.67,
-    "pvp": 0.7079,
-    "dy12m": 11.08
+    "vm": 997106876.92,
+    "pvp": 0.7147,
+    "dy12m": 10.97
    },
    "HSML11": {
-    "preco": 81.85,
+    "preco": 82.4,
     "prov12m": 8.76,
     "cotas": 21329976.0,
     "vpa": 99.67,
-    "vm": 1745858535.6,
-    "pvp": 0.8212,
-    "dy12m": 10.7
+    "vm": 1757590022.4,
+    "pvp": 0.8267,
+    "dy12m": 10.63
    },
    "HTMX11": {
-    "preco": 134.01,
+    "preco": 133.15,
     "prov12m": 16.0,
     "cotas": 2888094.0,
     "vpa": 148.23,
-    "vm": 387033476.94,
-    "pvp": 0.9041,
-    "dy12m": 11.94
+    "vm": 384549716.1,
+    "pvp": 0.8983,
+    "dy12m": 12.02
    },
    "IBCR11": {
-    "preco": 35.35,
+    "preco": 36.8,
     "prov12m": 7.25,
     "cotas": 958423.0,
     "vpa": 88.47,
-    "vm": 33880253.05,
-    "pvp": 0.3996,
-    "dy12m": 20.51
+    "vm": 35269966.4,
+    "pvp": 0.416,
+    "dy12m": 19.7
    },
    "ICRI11": {
-    "preco": 87.69,
+    "preco": 88.18,
     "prov12m": 12.45,
     "cotas": 3857359.0,
     "vpa": 99.83,
-    "vm": 338251810.71,
-    "pvp": 0.8784,
-    "dy12m": 14.2
+    "vm": 340141916.62,
+    "pvp": 0.8833,
+    "dy12m": 14.12
    },
    "INLG11": {
-    "preco": 55.98,
+    "preco": 55.32,
     "prov12m": 7.36,
     "cotas": 4512103.0,
     "vpa": 106.52,
-    "vm": 252587525.94,
-    "pvp": 0.5255,
-    "dy12m": 13.15
+    "vm": 249609537.96,
+    "pvp": 0.5193,
+    "dy12m": 13.3
    },
    "IRDM11": {
     "preco": 58.5,
@@ -5981,22 +5981,22 @@
     "pvp": 0.7441
    },
    "IRIM11": {
-    "preco": 56.07,
+    "preco": 55.96,
     "prov12m": 9.93,
     "cotas": 35225947.0,
     "vpa": 82.68,
-    "vm": 1975118848.29,
-    "pvp": 0.6782,
-    "dy12m": 17.71
+    "vm": 1971243994.12,
+    "pvp": 0.6768,
+    "dy12m": 17.74
    },
    "ITRI11": {
-    "preco": 73.11,
+    "preco": 71.75,
     "prov12m": 10.3,
     "cotas": 6250000.0,
     "vpa": 90.49,
-    "vm": 456937500.0,
-    "pvp": 0.8079,
-    "dy12m": 14.09
+    "vm": 448437500.0,
+    "pvp": 0.7929,
+    "dy12m": 14.36
    },
    "JPPA11": {
     "preco": 77.65,
@@ -6006,146 +6006,146 @@
     "dy12m": 7.73
    },
    "JSAF11": {
-    "preco": 6.46,
+    "preco": 6.53,
     "prov12m": 0.96,
     "cotas": 77523290.0,
     "vpa": 9.13,
-    "vm": 500800453.4,
-    "pvp": 0.7076,
-    "dy12m": 14.86
+    "vm": 506227083.7,
+    "pvp": 0.7152,
+    "dy12m": 14.7
    },
    "JSCR11": {
-    "preco": 7.49,
+    "preco": 7.45,
     "prov12m": 1.16,
     "cotas": 22137100.0,
     "vpa": 9.44,
-    "vm": 165806879.0,
-    "pvp": 0.7934,
-    "dy12m": 15.49
+    "vm": 164921395.0,
+    "pvp": 0.7892,
+    "dy12m": 15.57
    },
    "JSRE11": {
-    "preco": 59.14,
+    "preco": 59.74,
     "prov12m": 5.86,
     "cotas": 20767328.0,
     "vpa": 101.59,
-    "vm": 1228179777.92,
-    "pvp": 0.5821,
-    "dy12m": 9.91
+    "vm": 1240640174.72,
+    "pvp": 0.5881,
+    "dy12m": 9.81
    },
    "KCRE11": {
-    "preco": 8.13,
+    "preco": 8.12,
     "prov12m": 1.13,
     "cotas": 36000000.0,
     "vpa": 9.38,
-    "vm": 292680000.0,
-    "pvp": 0.8667,
-    "dy12m": 13.9
+    "vm": 292320000.0,
+    "pvp": 0.8657,
+    "dy12m": 13.92
    },
    "KFOF11": {
-    "preco": 75.42,
+    "preco": 76.76,
     "prov12m": 9.6,
     "cotas": 7014565.0,
     "vpa": 89.31,
-    "vm": 529038492.3,
-    "pvp": 0.8445,
-    "dy12m": 12.73
+    "vm": 538438009.4,
+    "pvp": 0.8595,
+    "dy12m": 12.51
    },
    "KIVO11": {
-    "preco": 51.16,
+    "preco": 51.33,
     "prov12m": 10.78,
     "cotas": 2222736.0,
     "vpa": 83.59,
-    "vm": 113715173.76,
-    "pvp": 0.612,
-    "dy12m": 21.07
+    "vm": 114093038.88,
+    "pvp": 0.6141,
+    "dy12m": 21.0
    },
    "KNCA11": {
-    "preco": 85.89,
+    "preco": 86.79,
     "prov12m": 11.41,
     "cotas": null,
     "vpa": null,
-    "dy12m": 13.28
+    "dy12m": 13.15
    },
    "KNCR11": {
-    "preco": 103.77,
+    "preco": 104.31,
     "prov12m": 13.57,
     "cotas": 107089622.0,
     "vpa": 102.64,
-    "vm": 11112690074.94,
-    "pvp": 1.011,
-    "dy12m": 13.08
+    "vm": 11170518470.82,
+    "pvp": 1.0163,
+    "dy12m": 13.01
    },
    "KNHF11": {
-    "preco": 87.83,
+    "preco": 88.4,
     "prov12m": 12.0,
     "cotas": 19663235.0,
     "vpa": 98.86,
-    "vm": 1727021930.05,
-    "pvp": 0.8884,
-    "dy12m": 13.66
+    "vm": 1738229974.0,
+    "pvp": 0.8942,
+    "dy12m": 13.57
    },
    "KNHY11": {
-    "preco": 93.75,
+    "preco": 94.32,
     "prov12m": 12.32,
     "cotas": 31173083.0,
     "vpa": 98.94,
-    "vm": 2922476531.25,
-    "pvp": 0.9475,
-    "dy12m": 13.14
+    "vm": 2940245188.56,
+    "pvp": 0.9533,
+    "dy12m": 13.06
    },
    "KNIP11": {
-    "preco": 88.48,
+    "preco": 89.66,
     "prov12m": 10.48,
     "cotas": 80078186.0,
     "vpa": 92.06,
-    "vm": 7085317897.28,
-    "pvp": 0.9611,
-    "dy12m": 11.84
+    "vm": 7179810156.76,
+    "pvp": 0.9739,
+    "dy12m": 11.69
    },
    "KNRI11": {
-    "preco": 154.86,
+    "preco": 158.5,
     "prov12m": 13.41,
     "cotas": 28204047.0,
     "vpa": 163.38,
-    "vm": 4367678718.42,
-    "pvp": 0.9479,
-    "dy12m": 8.66
+    "vm": 4470341449.5,
+    "pvp": 0.9701,
+    "dy12m": 8.46
    },
    "KNSC11": {
-    "preco": 8.47,
+    "preco": 8.63,
     "prov12m": 1.11,
     "cotas": 202202385.0,
     "vpa": 8.73,
-    "vm": 1712654200.95,
-    "pvp": 0.9702,
-    "dy12m": 13.11
+    "vm": 1745006582.55,
+    "pvp": 0.9885,
+    "dy12m": 12.86
    },
    "KNUQ11": {
-    "preco": 97.4,
+    "preco": 97.37,
     "prov12m": 14.18,
     "cotas": 21484730.0,
     "vpa": 101.23,
-    "vm": 2092612702.0,
-    "pvp": 0.9622,
+    "vm": 2091968160.1,
+    "pvp": 0.9619,
     "dy12m": 14.56
    },
    "KORE11": {
-    "preco": 64.1,
+    "preco": 64.13,
     "prov12m": 7.85,
     "cotas": 9625000.0,
     "vpa": 107.16,
-    "vm": 616962500.0,
-    "pvp": 0.5982,
-    "dy12m": 12.25
+    "vm": 617251250.0,
+    "pvp": 0.5985,
+    "dy12m": 12.24
    },
    "LIFE11": {
-    "preco": 5.91,
+    "preco": 5.95,
     "prov12m": 1.42,
     "cotas": 39761584.0,
     "vpa": 9.77,
-    "vm": 234990961.44,
-    "pvp": 0.6049,
-    "dy12m": 24.03
+    "vm": 236581424.8,
+    "pvp": 0.609,
+    "dy12m": 23.87
    },
    "LVBI11": {
     "preco": 102.5,
@@ -6157,58 +6157,58 @@
     "dy12m": 9.17
    },
    "MANA11": {
-    "preco": 8.46,
+    "preco": 8.5,
     "prov12m": 1.38,
     "cotas": 37536140.0,
     "vpa": 9.24,
-    "vm": 317555744.4,
-    "pvp": 0.9156,
-    "dy12m": 16.31
+    "vm": 319057190.0,
+    "pvp": 0.9199,
+    "dy12m": 16.24
    },
    "MCCI11": {
-    "preco": 90.4,
+    "preco": 90.3,
     "prov12m": 12.0,
     "cotas": 16960024.0,
     "vpa": 93.81,
-    "vm": 1533186169.6,
-    "pvp": 0.9636,
-    "dy12m": 13.27
+    "vm": 1531490167.2,
+    "pvp": 0.9626,
+    "dy12m": 13.29
    },
    "MCRE11": {
-    "preco": 6.68,
+    "preco": 6.65,
     "prov12m": 1.27,
     "cotas": 111598921.0,
     "vpa": 9.98,
-    "vm": 745480792.28,
-    "pvp": 0.6693,
-    "dy12m": 19.01
+    "vm": 742132824.65,
+    "pvp": 0.6663,
+    "dy12m": 19.1
    },
    "MFII11": {
-    "preco": 27.95,
+    "preco": 28.37,
     "prov12m": 8.46,
     "cotas": 6800000.0,
     "vpa": 97.47,
-    "vm": 190060000.0,
-    "pvp": 0.2868,
-    "dy12m": 30.27
+    "vm": 192916000.0,
+    "pvp": 0.2911,
+    "dy12m": 29.82
    },
    "MXRF11": {
-    "preco": 8.83,
+    "preco": 8.92,
     "prov12m": 1.18,
     "cotas": 567206273.0,
     "vpa": 9.26,
-    "vm": 5008431390.59,
-    "pvp": 0.9536,
-    "dy12m": 13.36
+    "vm": 5059479955.16,
+    "pvp": 0.9633,
+    "dy12m": 13.23
    },
    "NSLU11": {
-    "preco": 185.17,
+    "preco": 185.0,
     "prov12m": 41.61,
     "cotas": 1293286.0,
     "vpa": 253.21,
-    "vm": 239477768.62,
-    "pvp": 0.7313,
-    "dy12m": 22.47
+    "vm": 239257910.0,
+    "pvp": 0.7306,
+    "dy12m": 22.49
    },
    "OUJP11": {
     "preco": 53.0,
@@ -6228,13 +6228,13 @@
     "dy12m": 17.01
    },
    "PCIP11": {
-    "preco": 68.48,
+    "preco": 68.55,
     "prov12m": 10.39,
     "cotas": 17011707.0,
     "vpa": 91.88,
-    "vm": 1164961695.36,
-    "pvp": 0.7453,
-    "dy12m": 15.17
+    "vm": 1166152514.85,
+    "pvp": 0.7461,
+    "dy12m": 15.16
    },
    "PLCR11": {
     "preco": 79.1,
@@ -6245,58 +6245,58 @@
     "pvp": 0.9484
    },
    "PMIS11": {
-    "preco": 6.94,
+    "preco": 7.16,
     "prov12m": 1.13,
     "cotas": 14803242.0,
     "vpa": 9.3,
-    "vm": 102734499.48,
-    "pvp": 0.7462,
-    "dy12m": 16.28
+    "vm": 105991212.72,
+    "pvp": 0.7699,
+    "dy12m": 15.78
    },
    "PMLL11": {
-    "preco": 99.63,
+    "preco": 100.24,
     "prov12m": 11.86,
     "cotas": 17750467.0,
     "vpa": 118.98,
-    "vm": 1768479027.21,
-    "pvp": 0.8374,
-    "dy12m": 11.9
+    "vm": 1779306812.08,
+    "pvp": 0.8425,
+    "dy12m": 11.83
    },
    "PORD11": {
-    "preco": 7.58,
+    "preco": 7.63,
     "prov12m": 1.18,
     "cotas": 37283750.0,
     "vpa": 9.54,
-    "vm": 282610825.0,
-    "pvp": 0.7945,
-    "dy12m": 15.57
+    "vm": 284475012.5,
+    "pvp": 0.7998,
+    "dy12m": 15.47
    },
    "PSEC11": {
-    "preco": 44.5,
+    "preco": 44.85,
     "prov12m": 5.3,
     "cotas": 18399378.0,
     "vpa": 72.29,
-    "vm": 818772321.0,
-    "pvp": 0.6156,
-    "dy12m": 11.91
+    "vm": 825212103.3,
+    "pvp": 0.6204,
+    "dy12m": 11.82
    },
    "PVBI11": {
-    "preco": 63.02,
+    "preco": 63.68,
     "prov12m": 4.83,
     "cotas": 27130067.0,
     "vpa": 104.53,
-    "vm": 1709736822.34,
-    "pvp": 0.6029,
-    "dy12m": 7.66
+    "vm": 1727642666.56,
+    "pvp": 0.6092,
+    "dy12m": 7.58
    },
    "RBFM11": {
-    "preco": 8.91,
+    "preco": 8.75,
     "prov12m": 1.39,
     "cotas": 18746075.0,
     "vpa": 12.49,
-    "vm": 167027528.25,
-    "pvp": 0.7134,
-    "dy12m": 15.6
+    "vm": 164028156.25,
+    "pvp": 0.7006,
+    "dy12m": 15.89
    },
    "RBHG11": {
     "preco": 58.5,
@@ -6316,22 +6316,22 @@
     "pvp": 0.776
    },
    "RBRL11": {
-    "preco": 66.3,
+    "preco": 64.8,
     "prov12m": 7.8,
     "cotas": 6687035.0,
     "vpa": 94.39,
-    "vm": 443350420.5,
-    "pvp": 0.7024,
-    "dy12m": 11.76
+    "vm": 433319868.0,
+    "pvp": 0.6865,
+    "dy12m": 12.04
    },
    "RBRP11": {
-    "preco": 49.0,
+    "preco": 50.0,
     "prov12m": 4.55,
     "cotas": 12179186.0,
     "vpa": 78.46,
-    "vm": 596780114.0,
-    "pvp": 0.6245,
-    "dy12m": 9.29
+    "vm": 608959300.0,
+    "pvp": 0.6373,
+    "dy12m": 9.1
    },
    "RBRR11": {
     "preco": 63.0,
@@ -6343,58 +6343,58 @@
     "dy12m": 8.44
    },
    "RBRX11": {
-    "preco": 6.36,
+    "preco": 6.4,
     "prov12m": 1.06,
     "cotas": 146354302.0,
     "vpa": 9.33,
-    "vm": 930813360.72,
-    "pvp": 0.6817,
-    "dy12m": 16.67
+    "vm": 936667532.8,
+    "pvp": 0.686,
+    "dy12m": 16.56
    },
    "RBRY11": {
-    "preco": 72.33,
+    "preco": 71.62,
     "prov12m": 12.55,
     "cotas": 12769512.0,
     "vpa": 100.43,
-    "vm": 923618802.96,
-    "pvp": 0.7202,
-    "dy12m": 17.35
+    "vm": 914552449.44,
+    "pvp": 0.7131,
+    "dy12m": 17.52
    },
    "RBVA11": {
-    "preco": 7.64,
+    "preco": 7.62,
     "prov12m": 1.08,
     "cotas": 165268143.0,
     "vpa": 10.67,
-    "vm": 1262648612.52,
-    "pvp": 0.716,
-    "dy12m": 14.14
+    "vm": 1259343249.66,
+    "pvp": 0.7142,
+    "dy12m": 14.17
    },
    "RCRB11": {
-    "preco": 131.95,
+    "preco": 132.07,
     "prov12m": 13.88,
     "cotas": 3690695.0,
     "vpa": 189.68,
-    "vm": 486987205.25,
-    "pvp": 0.6956,
-    "dy12m": 10.52
+    "vm": 487430088.65,
+    "pvp": 0.6963,
+    "dy12m": 10.51
    },
    "RECR11": {
-    "preco": 52.9,
+    "preco": 53.9,
     "prov12m": 10.8,
     "cotas": 26441650.0,
     "vpa": 86.48,
-    "vm": 1398763285.0,
-    "pvp": 0.6117,
-    "dy12m": 20.42
+    "vm": 1425204935.0,
+    "pvp": 0.6233,
+    "dy12m": 20.04
    },
    "RECT11": {
-    "preco": 30.9,
+    "preco": 30.99,
     "prov12m": 5.4,
     "cotas": 8543493.0,
     "vpa": 89.8,
-    "vm": 263993933.7,
-    "pvp": 0.3441,
-    "dy12m": 17.48
+    "vm": 264762848.07,
+    "pvp": 0.3451,
+    "dy12m": 17.42
    },
    "RELG11": {
     "preco": 69.95,
@@ -6415,38 +6415,38 @@
     "dy12m": 21.09
    },
    "RZAG11": {
-    "preco": 7.74,
+    "preco": 7.84,
     "prov12m": 1.38,
     "cotas": null,
     "vpa": null,
-    "dy12m": 17.83
+    "dy12m": 17.6
    },
    "RZAK11": {
-    "preco": 67.48,
+    "preco": 68.14,
     "prov12m": 12.8,
     "cotas": 8807885.0,
     "vpa": 88.14,
-    "vm": 594356079.8,
-    "pvp": 0.7656,
-    "dy12m": 18.97
+    "vm": 600169283.9,
+    "pvp": 0.7731,
+    "dy12m": 18.78
    },
    "RZAT11": {
-    "preco": 70.06,
+    "preco": 70.59,
     "prov12m": 14.35,
     "cotas": 4235042.0,
     "vpa": 102.13,
-    "vm": 296707042.52,
-    "pvp": 0.686,
-    "dy12m": 20.48
+    "vm": 298951614.78,
+    "pvp": 0.6912,
+    "dy12m": 20.33
    },
    "RZTR11": {
-    "preco": 67.12,
+    "preco": 68.26,
     "prov12m": 11.2,
     "cotas": 18851720.0,
     "vpa": 97.61,
-    "vm": 1265327446.4,
-    "pvp": 0.6876,
-    "dy12m": 16.69
+    "vm": 1286818407.2,
+    "pvp": 0.6993,
+    "dy12m": 16.41
    },
    "SARE11": {
     "preco": 4.75,
@@ -6457,112 +6457,112 @@
     "pvp": 0.9443
    },
    "SNCI11": {
-    "preco": 74.47,
+    "preco": 74.38,
     "prov12m": 12.0,
     "cotas": 4200000.0,
     "vpa": 94.27,
-    "vm": 312774000.0,
-    "pvp": 0.79,
-    "dy12m": 16.11
+    "vm": 312396000.0,
+    "pvp": 0.789,
+    "dy12m": 16.13
    },
    "SNEL11": {
-    "preco": 6.83,
+    "preco": 6.78,
     "prov12m": 1.2,
     "cotas": 115047448.0,
     "vpa": 8.08,
-    "vm": 785774069.84,
-    "pvp": 0.8453,
-    "dy12m": 17.57
+    "vm": 780021697.44,
+    "pvp": 0.8391,
+    "dy12m": 17.7
    },
    "SPTW11": {
-    "preco": 21.03,
+    "preco": 20.92,
     "prov12m": 5.05,
     "cotas": 1798000.0,
     "vpa": 53.8,
-    "vm": 37811940.0,
-    "pvp": 0.3909,
-    "dy12m": 24.01
+    "vm": 37614160.0,
+    "pvp": 0.3888,
+    "dy12m": 24.14
    },
    "SPXS11": {
-    "preco": 7.16,
+    "preco": 7.11,
     "prov12m": 1.18,
     "cotas": 20189040.0,
     "vpa": 9.4,
-    "vm": 144553526.4,
-    "pvp": 0.7617,
-    "dy12m": 16.48
+    "vm": 143544074.4,
+    "pvp": 0.7564,
+    "dy12m": 16.6
    },
    "TEPP11": {
-    "preco": 6.35,
+    "preco": 6.38,
     "prov12m": 1.15,
     "cotas": 53763691.0,
     "vpa": 9.39,
-    "vm": 341399437.85,
-    "pvp": 0.6763,
-    "dy12m": 18.11
+    "vm": 343012348.58,
+    "pvp": 0.6794,
+    "dy12m": 18.03
    },
    "TGAR11": {
-    "preco": 29.1,
+    "preco": 29.45,
     "prov12m": 8.37,
     "cotas": 23567968.0,
     "vpa": 106.64,
-    "vm": 685827868.8,
-    "pvp": 0.2729,
-    "dy12m": 28.76
+    "vm": 694076657.6,
+    "pvp": 0.2762,
+    "dy12m": 28.42
    },
    "TOPP11": {
-    "preco": 61.93,
+    "preco": 61.83,
     "prov12m": 8.63,
     "cotas": 4528240.0,
     "vpa": 102.64,
-    "vm": 280433903.2,
-    "pvp": 0.6034,
-    "dy12m": 13.94
+    "vm": 279981079.2,
+    "pvp": 0.6024,
+    "dy12m": 13.96
    },
    "TORD11": {
-    "preco": 0.88,
+    "preco": 0.87,
     "prov12m": 0.08,
     "cotas": 5841933.0,
     "vpa": 36.72,
-    "vm": 5140901.04,
-    "pvp": 0.024,
-    "dy12m": 9.09
+    "vm": 5082481.71,
+    "pvp": 0.0237,
+    "dy12m": 9.2
    },
    "TRBL11": {
-    "preco": 41.61,
+    "preco": 42.08,
     "prov12m": 9.36,
     "cotas": 7739092.0,
     "vpa": 76.68,
-    "vm": 322023618.12,
-    "pvp": 0.5426,
-    "dy12m": 22.49
+    "vm": 325660991.36,
+    "pvp": 0.5488,
+    "dy12m": 22.24
    },
    "TRXF11": {
-    "preco": 47.5,
+    "preco": 47.18,
     "prov12m": 11.8,
     "cotas": 62430702.0,
     "vpa": 95.75,
-    "vm": 2965458345.0,
-    "pvp": 0.4961,
-    "dy12m": 24.84
+    "vm": 2945480520.36,
+    "pvp": 0.4927,
+    "dy12m": 25.01
    },
    "TVRI11": {
-    "preco": 81.36,
+    "preco": 81.68,
     "prov12m": 12.6,
     "cotas": 15919690.0,
     "vpa": 100.53,
-    "vm": 1295225978.4,
-    "pvp": 0.8093,
-    "dy12m": 15.49
+    "vm": 1300320279.2,
+    "pvp": 0.8125,
+    "dy12m": 15.43
    },
    "URPR11": {
-    "preco": 14.4,
+    "preco": 14.66,
     "prov12m": 3.79,
     "cotas": 11733895.0,
     "vpa": 91.07,
-    "vm": 168968088.0,
-    "pvp": 0.1581,
-    "dy12m": 26.32
+    "vm": 172018900.7,
+    "pvp": 0.161,
+    "dy12m": 25.85
    },
    "VCJR11": {
     "preco": 63.0,
@@ -6574,56 +6574,56 @@
     "dy12m": 10.08
    },
    "VCRI11": {
-    "preco": 6.84,
+    "preco": 6.9,
     "prov12m": 1.1,
     "cotas": 20543663.0,
     "vpa": 9.45,
-    "vm": 140518654.92,
-    "pvp": 0.7238,
-    "dy12m": 16.08
+    "vm": 141751274.7,
+    "pvp": 0.7302,
+    "dy12m": 15.94
    },
    "VGHF11": {
-    "preco": 3.92,
+    "preco": 3.96,
     "prov12m": 0.78,
     "cotas": 164721683.0,
     "vpa": 8.22,
-    "vm": 645708997.36,
-    "pvp": 0.4769,
-    "dy12m": 19.9
+    "vm": 652297864.68,
+    "pvp": 0.4818,
+    "dy12m": 19.7
    },
    "VGIA11": {
-    "preco": 8.05,
+    "preco": 8.11,
     "prov12m": 1.58,
     "cotas": null,
     "vpa": null,
-    "dy12m": 19.63
+    "dy12m": 19.48
    },
    "VGIP11": {
-    "preco": 64.29,
+    "preco": 64.63,
     "prov12m": 10.27,
     "cotas": 11787247.0,
     "vpa": 90.8,
-    "vm": 757802109.63,
-    "pvp": 0.708,
-    "dy12m": 15.97
+    "vm": 761809773.61,
+    "pvp": 0.7118,
+    "dy12m": 15.89
    },
    "VGIR11": {
-    "preco": 7.87,
+    "preco": 8.08,
     "prov12m": 1.47,
     "cotas": 146101287.0,
     "vpa": 9.81,
-    "vm": 1149817128.69,
-    "pvp": 0.8022,
-    "dy12m": 18.68
+    "vm": 1180498398.96,
+    "pvp": 0.8236,
+    "dy12m": 18.19
    },
    "VGRI11": {
-    "preco": 4.4,
+    "preco": 4.53,
     "prov12m": 1.03,
     "cotas": 35021736.0,
     "vpa": 8.63,
-    "vm": 154095638.4,
-    "pvp": 0.5098,
-    "dy12m": 23.41
+    "vm": 158648464.08,
+    "pvp": 0.5249,
+    "dy12m": 22.74
    },
    "VIFI11": {
     "preco": 7.46,
@@ -6632,58 +6632,58 @@
     "vpa": null
    },
    "VILG11": {
-    "preco": 92.02,
+    "preco": 92.99,
     "prov12m": 9.73,
     "cotas": 14997396.0,
     "vpa": 109.32,
-    "vm": 1380060379.92,
-    "pvp": 0.8417,
-    "dy12m": 10.57
+    "vm": 1394607854.04,
+    "pvp": 0.8506,
+    "dy12m": 10.46
    },
    "VINO11": {
-    "preco": 3.87,
+    "preco": 3.96,
     "prov12m": 0.51,
     "cotas": 82826295.0,
     "vpa": 9.78,
-    "vm": 320537761.65,
-    "pvp": 0.3957,
-    "dy12m": 13.18
+    "vm": 327992128.2,
+    "pvp": 0.4049,
+    "dy12m": 12.88
    },
    "VISC11": {
-    "preco": 104.05,
+    "preco": 104.48,
     "prov12m": 10.05,
     "cotas": 28828640.0,
     "vpa": 115.6,
-    "vm": 2999619992.0,
-    "pvp": 0.9001,
-    "dy12m": 9.66
+    "vm": 3012016307.2,
+    "pvp": 0.9038,
+    "dy12m": 9.62
    },
    "VIUR11": {
-    "preco": 2.4,
+    "preco": 2.42,
     "prov12m": 0.56,
     "cotas": 26946220.0,
     "vpa": 3.54,
-    "vm": 64670928.0,
-    "pvp": 0.678,
-    "dy12m": 23.33
+    "vm": 65209852.4,
+    "pvp": 0.6836,
+    "dy12m": 23.14
    },
    "VRTA11": {
-    "preco": 65.25,
+    "preco": 65.57,
     "prov12m": 10.2,
     "cotas": 15592424.0,
     "vpa": 83.15,
-    "vm": 1017405666.0,
-    "pvp": 0.7847,
-    "dy12m": 15.63
+    "vm": 1022395241.68,
+    "pvp": 0.7886,
+    "dy12m": 15.56
    },
    "VRTM11": {
-    "preco": 4.93,
+    "preco": 4.99,
     "prov12m": 1.07,
     "cotas": 46971245.0,
     "vpa": 9.42,
-    "vm": 231568237.85,
-    "pvp": 0.5234,
-    "dy12m": 21.7
+    "vm": 234386512.55,
+    "pvp": 0.5297,
+    "dy12m": 21.44
    },
    "VSLH11": {
     "preco": 1.21,
@@ -6703,29 +6703,29 @@
     "pvp": 0.9827
    },
    "WHGR11": {
-    "preco": 8.1,
+    "preco": 7.91,
     "prov12m": 1.2,
     "cotas": 30912378.0,
     "vpa": 9.55,
-    "vm": 250390261.8,
-    "pvp": 0.8482,
-    "dy12m": 14.81
+    "vm": 244516909.98,
+    "pvp": 0.8283,
+    "dy12m": 15.17
    },
    "XPCA11": {
-    "preco": 6.41,
+    "preco": 6.47,
     "prov12m": 1.24,
     "cotas": null,
     "vpa": null,
-    "dy12m": 19.34
+    "dy12m": 19.17
    },
    "XPCI11": {
-    "preco": 75.6,
+    "preco": 75.91,
     "prov12m": 10.56,
     "cotas": 8701551.0,
     "vpa": 87.11,
-    "vm": 657837255.6,
-    "pvp": 0.8679,
-    "dy12m": 13.97
+    "vm": 660534736.41,
+    "pvp": 0.8714,
+    "dy12m": 13.91
    },
    "XPIN11": {
     "preco": 62.04,
@@ -6737,40 +6737,40 @@
     "dy12m": 13.14
    },
    "XPLG11": {
-    "preco": 84.77,
+    "preco": 85.95,
     "prov12m": 9.84,
     "cotas": 51390097.0,
     "vpa": 105.03,
-    "vm": 4356338522.69,
-    "pvp": 0.8071,
-    "dy12m": 11.61
+    "vm": 4416978837.15,
+    "pvp": 0.8183,
+    "dy12m": 11.45
    },
    "XPML11": {
-    "preco": 90.2,
+    "preco": 92.35,
     "prov12m": 10.83,
     "cotas": 64308055.0,
     "vpa": 110.11,
-    "vm": 5800586561.0,
-    "pvp": 0.8192,
-    "dy12m": 12.01
+    "vm": 5938848879.25,
+    "pvp": 0.8387,
+    "dy12m": 11.73
    },
    "XPSF11": {
-    "preco": 5.85,
+    "preco": 5.84,
     "prov12m": 0.84,
     "cotas": 43302140.0,
     "vpa": 7.65,
-    "vm": 253317519.0,
-    "pvp": 0.7647,
-    "dy12m": 14.36
+    "vm": 252884497.6,
+    "pvp": 0.7634,
+    "dy12m": 14.38
    },
    "ZAVI11": {
-    "preco": 8.56,
+    "preco": 8.42,
     "prov12m": 1.39,
     "cotas": 11733220.0,
     "vpa": 14.09,
-    "vm": 100436363.2,
-    "pvp": 0.6075,
-    "dy12m": 16.24
+    "vm": 98793712.4,
+    "pvp": 0.5976,
+    "dy12m": 16.51
    }
   }
  },
@@ -7053,7 +7053,7 @@
   },
   {
    "d": "29/12/2026",
-   "v": 3607.95
+   "v": 3639.01
   }
  ]
 }
