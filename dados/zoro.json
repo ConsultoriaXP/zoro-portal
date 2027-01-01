@@ -1,16 +1,16 @@
 {
  "meta": {
-  "atualizado": "30/12/2026",
+  "atualizado": "31/12/2026",
   "data_ref_research": "Maio/2026",
-  "data_ref_mercado": "Cotacoes, valor de mercado, P/VP e DY 12m: Yahoo Finance, 30/12/2026. Ranking Clube FII e consenso das casas: Maio/2026."
+  "data_ref_mercado": "Cotacoes, valor de mercado, P/VP e DY 12m: Yahoo Finance, 31/12/2026. Ranking Clube FII e consenso das casas: Maio/2026."
  },
  "ifix": {
   "fech": 3625.52,
-  "data": "30/12/2026",
+  "data": "31/12/2026",
   "var_dia_pct": -0.37,
   "var_mes_pct": -1.05,
   "max_52s": 3990.57,
-  "obs": "IFIX em 3625,52 pontos no fechamento de 30/12/2026 (fonte: Yahoo (IFIX.SA))",
+  "obs": "IFIX em 3625,52 pontos no fechamento de 31/12/2026 (fonte: Yahoo (IFIX.SA))",
   "min_52s": 3425.42
  },
  "ifixEvo": [
@@ -5437,12 +5437,12 @@
  ],
  "precoFonte": {
   "fonte": "Yahoo Finance",
-  "data": "30/12/2026"
+  "data": "31/12/2026"
  },
  "mercado": {
   "fonte": "Yahoo Finance",
   "completo": false,
-  "atualizado_em": "30/12/2026 22:55 (BRT)",
+  "atualizado_em": "31/12/2026 23:06 (BRT)",
   "sem_cotacao": [
    "ARCT11",
    "BBPO11",
@@ -7057,6 +7057,10 @@
   },
   {
    "d": "30/12/2026",
+   "v": 3625.52
+  },
+  {
+   "d": "31/12/2026",
    "v": 3625.52
   }
  ]
